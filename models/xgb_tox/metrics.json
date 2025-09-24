@@ -1,0 +1,29 @@
+{
+  "train": {
+    "AUROC": 1.0,
+    "AUPRC": 1.0,
+    "F1": 0.9995,
+    "Precision": 0.999,
+    "Recall": 1.0,
+    "Support_pos": 5005,
+    "Support_neg": 6117
+  },
+  "val": {
+    "AUROC": 1.0,
+    "AUPRC": 1.0,
+    "F1": 0.9977,
+    "Precision": 0.9954,
+    "Recall": 1.0,
+    "Support_pos": 1073,
+    "Support_neg": 1311
+  },
+  "test": {
+    "AUROC": 0.9999,
+    "AUPRC": 0.9999,
+    "F1": 0.9967,
+    "Precision": 0.9935,
+    "Recall": 1.0,
+    "Support_pos": 1073,
+    "Support_neg": 1311
+  }
+}

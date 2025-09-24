@@ -1,0 +1,14 @@
+{
+  "efficacy": 0.1425,
+  "metabolism/pk": 0.3272,
+  "dosage": 0.8243,
+  "dosage, metabolism/pk": 7.526,
+  "dosage, efficacy": 7.8311,
+  "other": 8.7803,
+  "toxicity": 8.9154,
+  "efficacy, toxicity": 15.6622,
+  "other, metabolism/pk": 16.0972,
+  "toxicity, metabolism/pk": 17.0441,
+  "pd": 44.5769,
+  "unknown": 52.6818
+}

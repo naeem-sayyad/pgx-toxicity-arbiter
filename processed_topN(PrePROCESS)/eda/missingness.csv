@@ -1,0 +1,33 @@
+column,missing_count,missing_pct
+moa,2915,41.92
+Notes,855,12.3
+Comparison Allele(s) or Genotype(s),779,11.2
+indications,474,6.82
+Alleles,286,4.11
+atc,99,1.42
+Variant/Haplotypes,0,0.0
+atc_list,0,0.0
+moa_list,0,0.0
+moa_primary,0,0.0
+atc_primary,0,0.0
+indications_list,0,0.0
+row_id,0,0.0
+is_rsid,0,0.0
+is_starallele,0,0.0
+chembl_ok,0,0.0
+key_variant,0,0.0
+key_drug,0,0.0
+indications_primary,0,0.0
+Metabolizer types,0,0.0
+PMID_count,0,0.0
+PMID_list,0,0.0
+Gene,0,0.0
+PMID,0,0.0
+Sentence,0,0.0
+Significance,0,0.0
+Phenotype Category,0,0.0
+drug_name_chembl,0,0.0
+chembl_id,0,0.0
+drug_name_norm,0,0.0
+drug_name_pgx,0,0.0
+key_gene,0,0.0

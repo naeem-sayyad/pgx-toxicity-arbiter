@@ -1,0 +1,74 @@
+{
+  "input_rows": 12613,
+  "after_select_rows": 12613,
+  "clean_rows": 6799,
+  "reject_rows": 351,
+  "uniq_genes": 998,
+  "uniq_drugs": 150,
+  "uniq_variants": 3408,
+  "phenotype_distribution": {
+    "efficacy": 4026,
+    "metabolism/pk": 1696,
+    "dosage": 685,
+    "dosage, efficacy": 71,
+    "other": 66,
+    "dosage, metabolism/pk": 63,
+    "toxicity": 62,
+    "efficacy, toxicity": 37,
+    "other, metabolism/pk": 36,
+    "toxicity, metabolism/pk": 34,
+    "pd": 13,
+    "unknown": 10
+  },
+  "significance_distribution": {
+    "no": 3350,
+    "yes": 3105,
+    "unknown": 344
+  },
+  "null_counts": {
+    "Variant/Haplotypes": 0,
+    "Gene": 0,
+    "Alleles": 0,
+    "drug_name_pgx": 0,
+    "drug_name_norm": 0,
+    "chembl_id": 0,
+    "drug_name_chembl": 0,
+    "Phenotype Category": 0,
+    "Significance": 0,
+    "Sentence": 0,
+    "PMID": 0,
+    "indications": 0,
+    "moa": 0,
+    "atc": 0,
+    "Notes": 0,
+    "Comparison Allele(s) or Genotype(s)": 0,
+    "Metabolizer types": 0,
+    "PMID_list": 0,
+    "PMID_count": 0,
+    "indications_list": 0,
+    "indications_primary": 0,
+    "moa_list": 0,
+    "moa_primary": 0,
+    "atc_list": 0,
+    "atc_primary": 0,
+    "row_id": 0
+  },
+  "before_collapse_uniques": {
+    "Phenotype Category": 18,
+    "atc_primary": 2,
+    "moa_primary": 58,
+    "indications_primary": 67
+  },
+  "after_collapse_uniques": {
+    "Phenotype Category": 12,
+    "atc_primary": 2,
+    "moa_primary": 58,
+    "indications_primary": 67
+  },
+  "collapsed_counts": {
+    "pheno_rare": 30,
+    "atc_rare": 0,
+    "moa_rare": 0,
+    "ind_rare": 0
+  }
+}

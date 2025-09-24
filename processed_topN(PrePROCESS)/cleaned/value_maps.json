@@ -1,0 +1,24 @@
+{
+  "synonyms": {
+    "plavix": "clopidogrel",
+    "coumadin": "warfarin",
+    "tegretol": "carbamazepine",
+    "imuran": "azathioprine",
+    "ritalin": "methylphenidate",
+    "zofran": "ondansetron",
+    "pacerone": "amiodarone",
+    "zyloprim": "allopurinol",
+    "ultram": "tramadol"
+  },
+  "phenotype_mapping": {
+    "efficacy": "efficacy",
+    "toxicity": "toxicity",
+    "dosage": "dosage",
+    "unknown": "unknown"
+  },
+  "significance_mapping": {
+    "yes": "yes",
+    "no": "no",
+    "unknown": "unknown"
+  }
+}

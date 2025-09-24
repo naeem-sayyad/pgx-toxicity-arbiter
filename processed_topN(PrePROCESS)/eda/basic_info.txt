@@ -1,0 +1,9 @@
+Rows: 6954
+Columns: 32
+Duplicate rows: 0
+
+First 20 columns:
+Variant/Haplotypes, Gene, Alleles, drug_name_pgx, drug_name_norm, chembl_id, drug_name_chembl, Phenotype Category, Significance, Sentence, PMID, indications, moa, atc, Notes, Comparison Allele(s) or Genotype(s), Metabolizer types, PMID_list, PMID_count, indications_list
+
+All columns:
+Variant/Haplotypes, Gene, Alleles, drug_name_pgx, drug_name_norm, chembl_id, drug_name_chembl, Phenotype Category, Significance, Sentence, PMID, indications, moa, atc, Notes, Comparison Allele(s) or Genotype(s), Metabolizer types, PMID_list, PMID_count, indications_list, indications_primary, moa_list, moa_primary, atc_list, atc_primary, row_id, is_rsid, is_starallele, chembl_ok, key_variant, key_drug, key_gene

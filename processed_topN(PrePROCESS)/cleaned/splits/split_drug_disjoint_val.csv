@@ -1,0 +1,1393 @@
+row_id,Phenotype Category,Gene,drug_name_pgx,Variant/Haplotypes
+bb9b7b51777625d5984f29790a4e59e809f5f129,metabolism/pk,ABCG2,rosuvastatin,ABCG2 poor metabolizer
+f61d8eacba48877fd76eba23f627bff5b5110513,efficacy,COMT,duloxetine,COMT low activity
+04a89836b0912740ec5e9e9386d860478cb6a3f2,efficacy,CYP2A6,varenicline,CYP2A6 high activity
+f07d82d63b31b508f739135c85a66316c72748db,metabolism/pk,CYP2A6,cotinine,CYP2A6 low activity
+1056dfacdff2fed6be0b9323b0a045af590fa2e9,efficacy,CYP2A6,varenicline,CYP2A6 low activity
+15ea80eee3275209e852ad7577fa1f4c1599c0ef,efficacy,CYP2A6,varenicline,CYP2A6 normal metabolizer
+614913f05b7d10bdac20bc727d1eb11eb43afd2d,metabolism/pk,CYP2A6,cotinine,"CYP2A6*1, CYP2A6*2, CYP2A6*4, CYP2A6*9, CYP2A6*12"
+7cc485310583167c9fa504691241d039024d361a,metabolism/pk,CYP2B6,cyclophosphamide,"CYP2B6*1, CYP2B6*29"
+228590643a296571afb9117d0e647b499fef8589,metabolism/pk,CYP2B6,cyclophosphamide,"CYP2B6*1, CYP2B6*30"
+878d5acc22399510187e2ba2bc3dc657311f6947,metabolism/pk,CYP2B6,cotinine,"CYP2B6*1, CYP2B6*6"
+edfe2240286f69f06b0754173c6c7504fed7981f,efficacy,CYP2B6,cyclophosphamide,"CYP2B6*1, CYP2B6*6"
+fa23fed672a553c62cb95e918eb54fb612b86e47,efficacy,CYP2C19,morphine,CYP2C19 intermediate metabolizer
+7aef1e738bef6291c94bc982e949a6528cd8b7a8,efficacy,CYP2C19,esomeprazole,CYP2C19 normal metabolizer genotype
+d53326811e3a85571d908bcade1388813cac6f31,efficacy,CYP2C19,lansoprazole,CYP2C19 normal metabolizer genotype
+47975d95256fa88bba6f546c42b5c0e20492a6ff,efficacy,CYP2C19,esomeprazole,CYP2C19 poor metabolizer and intermediate metabolizer genotypes
+49ade1f05408546fee2222c75387aeb4ba98a786,efficacy,CYP2C19,lansoprazole,CYP2C19 poor metabolizer and intermediate metabolizer genotypes
+a677d0f58aa0c67a324653457150de854f75c4f5,metabolism/pk,CYP2C19,lansoprazole,CYP2C19 poor metabolizers
+4c0fdae78dd08b22c333c153bf9906852c3bf1b4,efficacy,CYP2C19,cyclophosphamide,CYP2C19 poor metabolizer
+ac6e8feb21f42fea5f5aee99a26bc43864424cab,metabolism/pk,CYP2C19,esomeprazole,CYP2C19 poor metabolizer
+807f7435cb4f7630909463c685d0d67223374043,metabolism/pk,CYP2C19,lansoprazole,CYP2C19 poor metabolizer
+596fd58eee3baa009ffc3cd407d99b4e87caea0b,efficacy,CYP2C19,morphine,CYP2C19 poor metabolizer
+36e04763d08ff207989d647bcb0c2727f8885173,metabolism/pk,CYP2C19,esomeprazole,CYP2C19 rapid metabolizer
+06a688271e366cc2e7cea42f919a5c75f9a3daee,efficacy,CYP2C19,aspirin,"CYP2C19*1, CYP2C19*17"
+659d2b8e385309892f7b0ed60626ccbe52caa2ce,"other, metabolism/pk",CYP2C19,carvedilol,"CYP2C19*1, CYP2C19*17"
+cdb87d8dfacf9d5ad473c449fc5d2e6f4c4e7b89,efficacy,CYP2C19,esomeprazole,"CYP2C19*1, CYP2C19*17"
+a674fd944875d09d3c6de422bc345bc630635f71,metabolism/pk,CYP2C19,lansoprazole,"CYP2C19*1, CYP2C19*17"
+3d599be784f58643099891d9787eab35c3aad7d1,efficacy,CYP2C19,lansoprazole,"CYP2C19*1, CYP2C19*2, CYP2C19*17"
+3e4dd6647b9b278e17ac702e81343c65f2b67e12,efficacy,CYP2C19,aspirin,"CYP2C19*1, CYP2C19*2, CYP2C19*3, CYP2C19*17"
+33cf385d194bd39f9fe8f189d7d692454ec69061,metabolism/pk,CYP2C19,endoxifen,"CYP2C19*1, CYP2C19*2, CYP2C19*3, CYP2C19*17"
+0f83c7c43cc1714caf70e916c46d41bdf4d9bdfb,metabolism/pk,CYP2C19,lansoprazole,"CYP2C19*1, CYP2C19*2, CYP2C19*3, CYP2C19*8, CYP2C19*9"
+75230f9d4e4ffc6142fed49c07738aeccf382134,efficacy,CYP2C19,aspirin,"CYP2C19*1, CYP2C19*2, CYP2C19*3"
+d188a2ca8fe31d8e6c31e09033c321bd1d281916,efficacy,CYP2C19,esomeprazole,"CYP2C19*1, CYP2C19*2, CYP2C19*3"
+d956a3ac6943392e0ef3878ba0fef590a4632613,efficacy,CYP2C19,lansoprazole,"CYP2C19*1, CYP2C19*2, CYP2C19*3"
+b991de42b783a5bddeb7de16763a508732a04236,metabolism/pk,CYP2C19,mephenytoin,"CYP2C19*1, CYP2C19*2, CYP2C19*3"
+a298361029c9c6bf90d49e52c85d1ec792aa45ab,metabolism/pk,CYP2C19,mephenytoin,"CYP2C19*1, CYP2C19*2, CYP2C19*5"
+3f2561ffb60dc4da9a70ea0c03849cef69b737a8,metabolism/pk,CYP2C19,mephenytoin,"CYP2C19*1, CYP2C19*2, CYP2C19*6"
+439b36eb099aa64790df7f2742b0e16b3c4b03f7,metabolism/pk,CYP2C19,mephenytoin,"CYP2C19*1, CYP2C19*26"
+8f6b55678a9b7c06d0645266db62251657f71e2b,efficacy,CYP2C19,aspirin,"CYP2C19*1, CYP2C19*2"
+9de21718f1e768038aa547236092a58390ee1ef3,"other, metabolism/pk",CYP2C19,carvedilol,"CYP2C19*1, CYP2C19*2"
+356af9564ac35a90e74ad2b5fdc2ad0609dfd328,metabolism/pk,CYP2C19,cyclophosphamide,"CYP2C19*1, CYP2C19*2"
+4a32d3212da5a17ad56a95d7f01fa28cb108f51f,efficacy,CYP2C19,esomeprazole,"CYP2C19*1, CYP2C19*2"
+ea702e39adfaca1fd460972957f1fa8ec145840e,metabolism/pk,CYP2C19,lansoprazole,"CYP2C19*1, CYP2C19*2"
+f3eadc3dd6869bd5e9039c3fbd10d770b1422879,metabolism/pk,CYP2C19,mephenytoin,"CYP2C19*1, CYP2C19*2"
+b957d4fe46de9bf19e47cc4068eb3b1d3c37bb6e,efficacy,CYP2C19,aspirin,"CYP2C19*1, CYP2C19*3"
+a783e50db72ced0efc3fda0447b2acfc2b6bcffe,metabolism/pk,CYP2C19,mephenytoin,"CYP2C19*1, CYP2C19*3"
+6d40944b76ba1fb74ce2bf1501f08bb2e954ccd2,"other, metabolism/pk",CYP2C19,carvedilol,CYP2C19*17
+af5476f90e8ab5a3174ec388808a710ac518da84,"other, metabolism/pk",CYP2C19,carvedilol,CYP2C19*1
+237781e8c64a8bb048c3642f9ebd085c11a3195f,efficacy,CYP2C19,esomeprazole,CYP2C19*1
+518d9c9c5c33695c578bf4dd820dff65d74f49ff,metabolism/pk,CYP2C19,lansoprazole,CYP2C19*1
+324544e209fc80a26ac12332f9c497f3675612e7,metabolism/pk,CYP2C19,mephenytoin,CYP2C19*1
+d6b46cc61b9e4d44fe3beb2331f2c50801466ac1,"other, metabolism/pk",CYP2C19,carvedilol,"CYP2C19*2, CYP2C19*17"
+5a2013a80452bde87baf18b9d7aa8f746c7c800b,metabolism/pk,CYP2C19,esomeprazole,"CYP2C19*2, CYP2C19*3, CYP2C19*17"
+ee2e92c778dd74571313c0a8ea68e49dc5a1b06c,"efficacy, toxicity",CYP2C19,aspirin,"CYP2C19*2, CYP2C19*3"
+e88ef5c4c263b6e950b08c1a01f4bd99d8e19364,metabolism/pk,CYP2C19,mephenytoin,"CYP2C19*2, CYP2C19*3"
+b11af83b2ab24ab79ed43c3060bc9b2d5daa8827,metabolism/pk,CYP2C19,mephenytoin,"CYP2C19*2, CYP2C19*7"
+49e9baf3f37099a0a9362f80732d4027bea67a3f,metabolism/pk,CYP2C19,mephenytoin,"CYP2C19*2, CYP2C19*8"
+e138f2f2fa073d9ff0782dae6fc90e1edd9e82cd,"other, metabolism/pk",CYP2C19,carvedilol,CYP2C19*2
+1d80a3ffb0d24f2f6bfa28abc8a12323709e60f6,metabolism/pk,CYP2C19,mephenytoin,CYP2C19*5
+bd6b8b6a0c4c78697721aadd3ab0f5e0e4e717a2,efficacy,CYP2C8,cyclophosphamide,"CYP2C8*1, CYP2C8*3"
+86bd267109915ee70529b582b1d5df18a4b82cc5,metabolism/pk,CYP2C9,endoxifen,CYP2C9 poor metabolizer and intermediate metabolizer genotypes
+e1cc2f096ad632cc9606e3cb2d77bcd7c8015205,metabolism/pk,CYP2C9,endoxifen,CYP2C9 poor metabolizers
+850d7d1509efb61da7ddbd4a60d93d0fdd1e946e,efficacy,CYP2C9,cyclophosphamide,CYP2C9 poor metabolizer
+59b315b1750c257f97e171beaaee7d0ed2d102ea,"other, metabolism/pk",CYP2C9,carvedilol,"CYP2C9*1, CYP2C9*2, CYP2C9*3"
+881420227e853e9e05aa30d7322496e6dad6f290,metabolism/pk,CYP2C9,endoxifen,"CYP2C9*1, CYP2C9*2, CYP2C9*3"
+747c07db38b5f021ad980e46a8c1e8c6c8051f34,"other, metabolism/pk",CYP2C9,carvedilol,"CYP2C9*1, CYP2C9*2"
+bd597b1a8c2bae2c80681802ec1aeeb3b756639d,"other, metabolism/pk",CYP2C9,carvedilol,"CYP2C9*1, CYP2C9*3"
+62f73ec66c50f5f2cb02f49bc2a4c1f6f5fcb0bb,metabolism/pk,CYP2C9,endoxifen,"CYP2C9*1, CYP2C9*3"
+fb6a824551578c697d1fa1d4bc9751376add8f8c,"other, metabolism/pk",CYP2C9,carvedilol,CYP2C9*1
+cf813ed980576c3a066fe5c4c982261110b607b6,metabolism/pk,CYP2D6,endoxifen,CYP2D6 intermediate metabolizers
+923425a977d6be1ee49c05db2fd3f97b4c3d9d3c,metabolism/pk,CYP2D6,dextromethorphan,CYP2D6 intermediate metabolizer
+eaffde81af0f8d99de346eba14dc4210c55e8c62,metabolism/pk,CYP2D6,endoxifen,CYP2D6 intermediate metabolizer
+aab0dff5b49b0b771a0e1be302b87a6ad69769b0,metabolism/pk,CYP2D6,endoxifen,CYP2D6 normal metabolizer and ultrarapid metabolizer
+aa607c5ca34541c2ac7b97f2b115d4c4038bf5d0,dosage,CYP2D6,carvedilol,CYP2D6 normal metabolizer genotype
+591011a53913e04699aef17bf0895006f38b31fd,metabolism/pk,CYP2D6,dextromethorphan,CYP2D6 normal metabolizer genotype
+e086a6fe425b816f13aaa76d4a741073d4df93b3,metabolism/pk,CYP2D6,endoxifen,CYP2D6 normal metabolizer
+faed067272bebacb54fced06f508e096279bed5a,metabolism/pk,CYP2D6,endoxifen,CYP2D6 poor metabolizer and intermediate metabolizer genotypes
+a3ce66839514c57f41ce9aeffae846d920c70bad,efficacy,CYP2D6,duloxetine,CYP2D6 poor metabolizer phenotype
+f64d2d3052611ca581f4dbd082c720e8abddf80d,metabolism/pk,CYP2D6,endoxifen,CYP2D6 poor metabolizer phenotype
+46453b7e4db8e1d64d106301a01cdb829e4cdd38,metabolism/pk,CYP2D6,morphine,CYP2D6 poor metabolizer phenotype
+51cb289c4d34eeb85558f7ef1e527e0236b5735d,metabolism/pk,CYP2D6,endoxifen,CYP2D6 poor metabolizers and intermediate metabolizers
+6425dfab1cb29a4372a16bbc619e61c4f2d763aa,efficacy,CYP2D6,morphine,CYP2D6 poor metabolizers and intermediate metabolizers
+9c0163eef2fe915845e36f398aecb852193d95d9,metabolism/pk,CYP2D6,endoxifen,CYP2D6 poor metabolizers
+46582c9231d7f740dc42691b672d474c1c28860e,metabolism/pk,CYP2D6,dextromethorphan,CYP2D6 poor metabolizer
+c13e4247d21bcd4ed5f3657d90de64ad71422dc4,metabolism/pk,CYP2D6,duloxetine,CYP2D6 poor metabolizer
+29733827b5d50d5095a9f4380c1ed9fcee03758e,metabolism/pk,CYP2D6,endoxifen,CYP2D6 poor metabolizer
+b57bfe375f4e5daf9036209cb54c13b804290c90,metabolism/pk,CYP2D6,morphine,CYP2D6 ultrarapid metabolizer genotype
+23a09936cb82ae2197769621ec1126f3d3b9a654,"dosage, efficacy",CYP2D6,morphine,CYP2D6 ultrarapid metabolizer phenotype
+40fc072ad5bf8c85f5ffcf2a3a902b93424dfb67,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*10, CYP2D6*14"
+915b6f25def72430ab917e540a3fd9432d801497,metabolism/pk,CYP2D6,gefitinib,"CYP2D6*1, CYP2D6*10, CYP2D6*36"
+0a82c47d34f862c9ee762e8f8cc9790af74d1991,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*10, CYP2D6*49, CYP2D6*52"
+ac26577b3bd6d9c43144e9648e2c59ae956b85b3,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*10"
+50d70bf3e806abe953e401a806c61eb92de6d0a7,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*10"
+63d082fe72e430b527fe66c81ecc7f3f20f6a82f,efficacy,CYP2D6,sufentanil,"CYP2D6*1, CYP2D6*10"
+abda42434c573e916c7d3a4a650766c0032889cb,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*17"
+64a39da6281a9a73031aec6cfb13209d882b70eb,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*1x2, CYP2D6*2, CYP2D6*2x2, CYP2D6*3, CYP2D6*4, CYP2D6*10, CYP2D6*17"
+baacfe2b54e85203e7bb185a4a1bded22a6ac475,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*1x2, CYP2D6*2, CYP2D6*3, CYP2D6*4, CYP2D6*4x2, CYP2D6*5, CYP2D6*10, CYP2D6*17, CYP2D6*29, CYP2D6*35, CYP2D6*41"
+9700649f9db1628b1ed63b0ee3aaab03fd3b3756,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*1xN, CYP2D6*2, CYP2D6*2xN, CYP2D6*3, CYP2D6*4, CYP2D6*5, CYP2D6*6, CYP2D6*9, CYP2D6*10, CYP2D6*35, CYP2D6*41"
+e6e86b201743cebc95567a571d3965e805956afb,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*1xN, CYP2D6*2, CYP2D6*2xN, CYP2D6*3, CYP2D6*4, CYP2D6*5, CYP2D6*9, CYP2D6*10, CYP2D6*41"
+54c1e491e0dc7cd7eafc16006536edefa7abeb42,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*1xN, CYP2D6*2, CYP2D6*2xN, CYP2D6*4, CYP2D6*9, CYP2D6*10, CYP2D6*17, CYP2D6*41"
+5608298a6e9551a734f04e9e2b66b7325f284228,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*2, CYP2D6*10, CYP2D6*10x2"
+eb62ce94eb035fe01c3e30d150e08f075470a1e6,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*2, CYP2D6*10, CYP2D6*21, CYP2D6*44"
+889d4f3fdbeff0a345d3544dd126d5e5d45bedb9,metabolism/pk,CYP2D6,carvedilol,"CYP2D6*1, CYP2D6*2, CYP2D6*10"
+963554e5acf977eef0a32e59585122d0f466f26e,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*2, CYP2D6*10"
+db11f969ef535c40466429998d81b8e2ea802fc4,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*2, CYP2D6*17, CYP2D6*29"
+be17a66b26532702b53f6115e8283a9cff8f9e1f,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*2, CYP2D6*17, CYP2D6*29"
+c5e6f1be527be59d12972e9f2cf1165926dbdade,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*2, CYP2D6*17"
+340f4b63194a0e665040fe8eb85e19f31a809637,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*2, CYP2D6*2xN, CYP2D6*3, CYP2D6*4, CYP2D6*5, CYP2D6*6, CYP2D6*9, CYP2D6*10, CYP2D6*17, CYP2D6*29, CYP2D6*35, CYP2D6*41"
+82420f404b01fb9b914d75d92953c2bd36c73dc3,metabolism/pk,CYP2D6,gefitinib,"CYP2D6*1, CYP2D6*2, CYP2D6*3, CYP2D6*4, CYP2D6*4xN, CYP2D6*5, CYP2D6*6, CYP2D6*41"
+8602b9796eb173b2f1b8187db99896758eb764a4,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*2, CYP2D6*3, CYP2D6*4, CYP2D6*5, CYP2D6*6, CYP2D6*9, CYP2D6*10, CYP2D6*17, CYP2D6*41"
+1d6c4095cc49da41b82c7e49503e1771f92d9b9b,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*2, CYP2D6*3, CYP2D6*4, CYP2D6*5, CYP2D6*6"
+9044ea63a3513b20b6551a9a0e19961aa04190c5,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*2, CYP2D6*3, CYP2D6*4, CYP2D6*9, CYP2D6*10, CYP2D6*41"
+fe36a96ede851c6c98e72c9b3c4a4628626f2ef7,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*2, CYP2D6*4, CYP2D6*5, CYP2D6*10, CYP2D6*17, CYP2D6*41"
+e727b58b597d0459026a1b4338ef27895c53e9f5,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*2, CYP2D6*5, CYP2D6*10, CYP2D6*41"
+2c9e6bdd4ecc9d3256afda38f02c40d8ff1805c9,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*2, CYP2D6*5"
+b7adc178b5b55da50f8bce9e9ec584b726d3bf49,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*29"
+8b04404c0fe18d06f6a6f9116311cd70388c51de,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*2"
+33bd0cdb66752cd97cf498a104d92776a9631f65,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*3, CYP2D6*4, CYP2D6*5, CYP2D6*6, CYP2D6*9, CYP2D6*10, CYP2D6*17, CYP2D6*41"
+8a8bd5761fb346dc02cc5cbd1842869c94f7d5e6,"other, metabolism/pk",CYP2D6,carvedilol,"CYP2D6*1, CYP2D6*3, CYP2D6*4, CYP2D6*5, CYP2D6*6"
+fa2304a0d3c1a513673863781bafcfe24b7a011b,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*3, CYP2D6*4, CYP2D6*5, CYP2D6*6"
+d1e6b69b17f8dfae7357f2c650419c1ac942ac83,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*3, CYP2D6*4, CYP2D6*6, CYP2D6*7"
+426f13380d61052ccb11b1f7d5afcbe0ae84cc48,"other, metabolism/pk",CYP2D6,carvedilol,"CYP2D6*1, CYP2D6*3, CYP2D6*4, CYP2D6*6"
+f06b56652e4639835db58ac353fdd745de092713,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*4, CYP2D6*10, CYP2D6*17"
+e0cf6538f9cfda621fbe82366acc3e4bd76b7de7,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*4, CYP2D6*5, CYP2D6*6"
+da93d28ca4a1f2e206615a21999edc32dcb0a62d,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*4, CYP2D6*5"
+e3aebf404bee6fbc1b38ca2353bb08ca87af704b,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*4, CYP2D6*6, CYP2D6*8"
+197fd18a929694ff85865008003eeb03bde5cf5f,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*41"
+f1ff0a374db4b152c7fc272c6c0324f3101d2099,metabolism/pk,CYP2D6,carvedilol,"CYP2D6*1, CYP2D6*4"
+9417cf29f34b5bfb86f6a34b04745603db5fec65,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*4"
+50d6c8c5e3eb5884b12cc1055c5c44e51f897a8f,efficacy,CYP2D6,duloxetine,"CYP2D6*1, CYP2D6*4"
+684a4844065ebbbba9e27487aa21672b5c89e2b1,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*4"
+067d247bab9c008568e3e334ca9da200c52a0608,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*5, CYP2D6*10, CYP2D6*18, CYP2D6*21, CYP2D6*41, CYP2D6*49, CYP2D6*52"
+84dae33168515297586f455cd8a75b8a282e9d73,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*5, CYP2D6*10"
+e2724211d2e889cdafcae67c9121428d85d6ce55,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*5, CYP2D6*10"
+cf337ff51603080aa26f77503014d5da4d92e98e,metabolism/pk,CYP2D6,gefitinib,"CYP2D6*1, CYP2D6*5, CYP2D6*10"
+b85a88be236f72e88c3561826c61a0be4d3aa66e,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*5, CYP2D6*17"
+7bd9d940d0c021777145e1ed4b057bd7ed6ccf5c,metabolism/pk,CYP2D6,carvedilol,"CYP2D6*1, CYP2D6*5"
+d28e8c547f5aa88f127fd7073d906e6ca061db90,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*1, CYP2D6*5"
+8e72db41e9545f4ead502c8edc4e08719db00488,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*1, CYP2D6*9, CYP2D6*10, CYP2D6*41"
+a0dcfc7086e5f348a9840d1801fe3f105c7566a1,metabolism/pk,CYP2D6,morphine,"CYP2D6*10, CYP2D6*41"
+d72c742d2df2064afd886bfff59cd8647a132729,metabolism/pk,CYP2D6,carvedilol,CYP2D6*10
+356ce1aac5a8eea0ad8152e1202927eb112e9412,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*2, CYP2D6*36"
+15e78e4553a643e9603c9fabbee4864a47814c6d,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*2, CYP2D6*5, CYP2D6*100, CYP2D6*101"
+c5dbbb9c743d03124aff732028f1821a14b16d10,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*2, CYP2D6*59"
+3a84233838577efc381843f356ddd0db2a7eabe5,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*2xN, CYP2D6*3, CYP2D6*4, CYP2D6*5"
+399776652e87957526f45243de00ebaa4314915f,dosage,CYP2D6,carvedilol,"CYP2D6*3, CYP2D6*4, CYP2D6*10"
+b23cfb0ee0e8b69e699b672a24d64610b1c0b1b6,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*3, CYP2D6*4, CYP2D6*4xN, CYP2D6*6, CYP2D6*40"
+f8f4a9a3c99810620263df9863e81a2464dc3b48,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*3, CYP2D6*4, CYP2D6*5, CYP2D6*10, CYP2D6*17"
+dbd7eaa06428021bb8a99d6215bafc8efe490020,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*3, CYP2D6*4, CYP2D6*5, CYP2D6*6, CYP2D6*15"
+38cf97d62cf352d4dc68936784bba6ad55a03978,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*4, CYP2D6*15"
+043057e2353412a75b24d837b008c7f32b21d50d,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*4, CYP2D6*31"
+27fb7c3773fd7265757f1fa0f960fd584dc51b18,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*4, CYP2D6*4x2, CYP2D6*36"
+714892388f6f1771a9a197d3732496ad1db44332,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*4, CYP2D6*4xN, CYP2D6*5"
+f2271047df636f78b4899f5a6b4e6b9f854edd85,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*4, CYP2D6*5, CYP2D6*10, CYP2D6*41"
+a88657e370255067cdeb4155b686089a7f8ededd,dosage,CYP2D6,carvedilol,"CYP2D6*4, CYP2D6*5, CYP2D6*6"
+4a37896e1b1e98ca6263d288d174d877f6c971e6,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*4, CYP2D6*59"
+1186230e957af2cec578a1c0f11d6bffa9e5442a,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*4, CYP2D6*69"
+b28c0a0b7bd623f58f373ed3dd18205652ba4e26,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*4, CYP2D6*6"
+49134327a4502d55e16d7355cfde4d9b231b4d4d,metabolism/pk,CYP2D6,endoxifen,"CYP2D6*4, CYP2D6*9, CYP2D6*10, CYP2D6*41"
+6e4109c93ed849704085496d4d8635834882077f,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*40, CYP2D6*42"
+889a12426d8c9dc9ac86acf4d7684d44503bc736,metabolism/pk,CYP2D6,dextromethorphan,CYP2D6*41
+533298653defe35e5acd3db44a3d38808f1c55d6,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*4xN, CYP2D6*12, CYP2D6*29, CYP2D6*84"
+a46fd121c0623d259f97a6f78812ad1ccd87447e,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*4xN, CYP2D6*56"
+c7296c01e1c08b6ad2186c1486c86dc6a33e3f25,metabolism/pk,CYP2D6,carvedilol,CYP2D6*4
+42ac28813c538a7c7df37200c0068be2d2327b54,metabolism/pk,CYP2D6,dextromethorphan,CYP2D6*4
+f01bb3f11a0025b339a3ccb1720ab437674184d0,metabolism/pk,CYP2D6,duloxetine,CYP2D6*4
+ada7b822a188f42e282fdb5e40294df8ae14dd9a,efficacy,CYP2D6,morphine,CYP2D6*4
+49ea0b1b7665af4556957570f77047a880fcdac2,metabolism/pk,CYP2D6,dextromethorphan,"CYP2D6*5, CYP2D6*13"
+30d7ca8db5a9ecb69446bdd78924638c053bbdb4,metabolism/pk,CYP2D6,carvedilol,CYP2D6*5
+c42285ea14ac1fff44d875dd8e5639b99a1870e4,metabolism/pk,CYP3A4,endoxifen,CYP3A4 poor metabolizer and intermediate metabolizer genotypes
+5b66adda5d8134e8ff459569101ee4a061fecdaf,metabolism/pk,CYP3A4,endoxifen,"CYP3A4*1, CYP3A4*22"
+57775550e2863267411120b90cac9200f9b20682,"dosage, metabolism/pk",CYP3A4,sirolimus,"CYP3A4*1, CYP3A4*22"
+b74aee9f45bfc03a97dde05f72a6fcd546be2956,metabolism/pk,CYP3A4,sirolimus,"CYP3A4*8, CYP3A4*20"
+439578b8ca48f0cd9cba56be593404ea7dfcebf7,metabolism/pk,CYP3A5,endoxifen,CYP3A5 poor metabolizer and intermediate metabolizer genotypes
+4989572e9576f8fa0ea0ad0d4b0efdd232c93cdf,efficacy,CYP3A5,aspirin,"CYP3A5*1, CYP3A5*3"
+c44d68edfcdf559fa4fce2c3e358a324e2dcffa3,efficacy,CYP3A5,cyclophosphamide,"CYP3A5*1, CYP3A5*3"
+dd2ed2e88ed2a4c72c576b2c3d244bd2fe75f00c,metabolism/pk,CYP3A5,endoxifen,"CYP3A5*1, CYP3A5*3"
+ada076d8dec681ba3e84ad8d7ab7b01053b3a15e,metabolism/pk,CYP3A5,gefitinib,"CYP3A5*1, CYP3A5*3"
+b484b5ac785962f7c87f0f50a4d8a2e907cf6b45,metabolism/pk,CYP3A5,sirolimus,"CYP3A5*1, CYP3A5*3"
+1812a03ec641b22062855aa34f1322f492fac10b,dosage,CYP3A5,sufentanil,"CYP3A5*1, CYP3A5*3"
+1655f57ba6b2e54d2ade58a870fd6c3d1bbe8957,metabolism/pk,CYP3A5,sirolimus,"CYP3A5*1, CYP3A5*6"
+e5a5f8e98c52c5e2dccb8d945936838187c30d83,efficacy,GSTM1,capecitabine,"GSTM1 non-null, GSTM1 null"
+80bb90fb8e898cf061c73b1236acfe5f643277c0,efficacy,GSTM1,cisplatin,"GSTM1 non-null, GSTM1 null"
+e6c06bcbacaa9feb4fef5390d38d3f9ebf989c1b,efficacy,GSTM1,cyclophosphamide,"GSTM1 non-null, GSTM1 null"
+129d56a375383ceccddbb0f5d07bf19517a47086,efficacy,GSTM1,platinum compounds,"GSTM1 non-null, GSTM1 null"
+6fd740620a1b85ed3e21c9805b593bce6f7fd692,efficacy,GSTT1,capecitabine,"GSTT1 non-null, GSTT1 null"
+a9758f4243db34373b745ce2663b989550ff03ac,efficacy,GSTT1,cisplatin,"GSTT1 non-null, GSTT1 null"
+d8ec72a82e4ef60165a8544aae539b0122799dfd,efficacy,GSTT1,platinum compounds,"GSTT1 non-null, GSTT1 null"
+4524c43bd1d84271bb4db2358042284cf4186fee,efficacy,HLA-C,methotrexate,HLA-C*06:02
+bde10eb876aec33ee5fa898ecdc5b2d5c5c07a93,efficacy,HLA-DQB1,methotrexate,HLA-DQB1*03:01
+330962dcdad7cb972a54d3c06a361fd959f298a6,efficacy,HLA-DQB1,methotrexate,HLA-DQB1*03:03
+478c452c33f26e2a2b263460ea19880eef9714f5,efficacy,HLA-DQB1,methotrexate,HLA-DQB1*06:03
+4ab649cd1626c6ef5f4b3cc205e342450e825f01,efficacy,HLA-DRB1,etanercept,HLA-DRB1*04:01
+a1ec99757d5d9a1532435e1692453f472c79bc20,efficacy,HLA-DRB1,methotrexate,HLA-DRB1*04:05
+fc4204b438ee685c1f22293ecc94ba94583d42d7,efficacy,HLA-DRB1,methotrexate,HLA-DRB1*09:01
+14c74a843977449d6e15cfe412079b6a7ba0401e,efficacy,HLA-DRB1,methotrexate,HLA-DRB1*13:01
+b2b7f2602749e2101bead99fa1d8c02afb3a4688,metabolism/pk,NAT2,rosuvastatin,NAT2 slow acetylator
+1d1ba4a9147202277b3afa9573ee44b6d9a67148,metabolism/pk,UGT2B7,morphine,rs10006452
+28196eebf25a7a288db1f9be135fff271f8817a2,efficacy,CFI,ranibizumab,rs10033900
+2f66ab5df3e36d853893d84faba59a895e76f272,efficacy,AREG,cetuximab,rs10034692
+329bbf3393e8a5edd9cdb7272b08dacbd883fe53,efficacy,XRCC4,platinum compounds,rs10040363
+f60b7b5586fcb080681d15308968b40355e841ea,efficacy,GABRA1,lamotrigine,rs10068980
+74824f2b10ce7fd5e4454027b2522337a084f8e8,efficacy,GABRA1,oxcarbazepine,rs10068980
+1bcee800041570d0e1f0226930cdabf30f2d097d,efficacy,NEDD4L,hydrochlorothiazide,rs1008899
+be8026d57672fab886e9c65a25a1f1ec0712be6b,efficacy,CDKN2B-AS1,platinum compounds,rs10120688
+9248b37717b6dd1bf408da0d9c2e875554feaefe,efficacy,INVS,duloxetine,rs10123866
+0e9dd88ac6975b149b01fc3c46f8d6cd9da61fc9,efficacy,TEX10,duloxetine,rs10124893
+dce1e830ac747186bf7299b4c618080543dd516a,efficacy,EREG,cetuximab,rs1017733
+7520be43ebd10b25734be9351cd854f2c7811191,toxicity,ATIC,methotrexate,rs10197559
+52eebd9a3cb042581ed509c749852ccfa6716500,efficacy,GALNT14,cisplatin,rs10209881
+9eb927c9ad79bf6b6743c2446f329a3230e4950e,efficacy,PRKAG2,hydrochlorothiazide,rs10224002
+a907a82ad9ffd34eb590d4944ea1211e3826145d,efficacy,IL6,duloxetine,rs10242595
+b70467efc62b5d6a41cede4cd2e8aec89d2ab765,metabolism/pk,ABCB1,methotrexate,rs10264990
+faba5102f1da725ad0cf9ac37e93a2c68ba89448,metabolism/pk,ABCB1,methotrexate,rs10267099
+01b6ee1b41506d1e5a5f149722744aae3bf33f82,efficacy,ABCB1,cyclophosphamide,rs10276036
+aac33171411e908b12b56ba964ba7289a92824f4,metabolism/pk,ABCB1,methotrexate,rs10276036
+e33ffb0085922e96aba7280f18cd009520628b62,efficacy,LTA,etanercept,rs1041981
+ff471f11c318e4c83317c66fd5ee5cef24070bd7,dosage,SLC6A4,morphine,rs1042173
+d562f751a9461884e6f2a0ce4cbef80617be3ef2,efficacy,TP53,capecitabine,rs1042522
+55c2367dfb0b0eabdde05f44ad128df83de08fbc,efficacy,TP53,cisplatin,rs1042522
+2042a08eea982ec5b89179ba59a52a9dc6b3f817,efficacy,ADRB2,carvedilol,rs1042713
+aa1b29f42daae894c9a444c78cf2de5d3ec17dbf,efficacy,ADRB2,hydrochlorothiazide,rs1042713
+0f369062870ae3dd697c0159bfa70de2342793c8,efficacy,ADRB2,carvedilol,rs1042714
+26f2821cfb38fb6f069ed78ca7cfed2d3d7d9599,efficacy,RRM1,carboplatin,rs1042858
+adf6235545f680f3438c8bac019600f297483f4e,efficacy,VEGFA,cisplatin,rs10434
+189a5379d3f56720c4de0bc801fccd6ec8325db9,efficacy,CHRNA4,varenicline,rs1044396
+e6482efaf090a38833180f85e6df779866caa3cd,metabolism/pk,SLCO1B1,methotrexate,rs10444413
+db62d34250b7e998a06d7ffc5b6c326f2efe780a,efficacy,CMPK1,cisplatin,rs1044457
+fa213b6d88db21d7f7aa1f1037443126aa567e59,efficacy,HMGB1,platinum compounds,rs1045411
+9788a7285f4573daafe3a0f1aafe56fa6557ff50,efficacy,LPA,rosuvastatin,rs10455872
+227e1a7b935076918c5098c15cd25c165c5a719b,efficacy,ABCB1,aspirin,rs1045642
+ca58f7808fc76cbbc1418359a32ce0f3571864f3,efficacy,ABCB1,cisplatin,rs1045642
+fb1e6db4942c02e0905d59cc3e2899c0a18b4859,efficacy,ABCB1,esomeprazole,rs1045642
+55cd1edfd4609b8baf8a575407b472f6a291c623,metabolism/pk,ABCB1,gefitinib,rs1045642
+f95aadafaa532a95efbe18e4a1b2d8dd0694d6bb,metabolism/pk,ABCB1,lamotrigine,rs1045642
+8090ef631773b0c97a3d88439dabe4681548b48e,"other, metabolism/pk",ABCB1,lansoprazole,rs1045642
+80556f108f3149da343fc5d0f570b651fbe1f35a,efficacy,ABCB1,leucovorin,rs1045642
+d55235dd1b85e36cb77ebda6443d3e95ad28dfb2,efficacy,ABCB1,methotrexate,rs1045642
+7922cc692a16cc0f6dc6ee2b0654265ea77e7b20,dosage,ABCB1,morphine,rs1045642
+8372ffd179af3e3855ef231ee6e8d3de227c158b,metabolism/pk,ABCB1,oxcarbazepine,rs1045642
+f4299536d512388a7be00b8788546cf0975b250e,efficacy,ABCB1,platinum compounds,rs1045642
+097765c859fe5010009977ebb4d16a6566d3be12,metabolism/pk,ABCB1,sirolimus,rs1045642
+603d3c893919b7081beb33d77d3c2d9a383214ab,dosage,ABCB1,sufentanil,rs1045642
+d66756acebe3d9245d45845d71c8f43f9f58bb16,metabolism/pk,OPRM1,cotinine,rs10457090
+0975e952f99ed9e97ee8f49a258d93524125e3f9,metabolism/pk,GGH,methotrexate,rs10464903
+89ef1bd4628c1b701c79d89ee5838f80a6ba7177,efficacy,ERCC5,platinum compounds,rs1047768
+1cc7d9618af3607113fa6925aedf77efdf93266c,efficacy,EXO1,capecitabine,rs1047840
+0c05130a3bd727da206170a96feeba5b746143eb,efficacy,CYP1A1,capecitabine,rs1048943
+1107fdd1c5dbfa59777ebb8c96a6ebc523bddf65,efficacy,CYP1A1,platinum compounds,rs1048943
+097206f30dac6b70d6bd1719b60fa0b6fd646b4d,efficacy,ARMS2,ranibizumab,rs10490924
+33581cf8b0e08fd8e4f5765c54d2f79a57916441,efficacy,AQP1,cisplatin,rs1049305
+216ebce3d37c44d44ff54f198cf20ba20b996218,efficacy,SH3BP2,etanercept,rs10499194
+bc59ae8491fb66145d0fe48ddc3e29f5c310c5b0,efficacy,FCGR2B,etanercept,rs1050501
+a46f76b49355d8e5bb0f395ca369885bbec1e8f4,efficacy,SLC19A1,capecitabine,rs1051266
+05e264d751c2ac554cf49ee72d863ce86773933f,efficacy,SLC19A1,leucovorin,rs1051266
+d171610db815aacc1d535fdf1e29969dd2439fa5,metabolism/pk,SLC19A1,methotrexate,rs1051266
+756966d3e2b2a62460bff94642218103b12947f6,metabolism/pk,SLC19A1,methotrexate,rs1051296
+4a57ce37f638ad05dc75df852cbc3c69c6fcaf4f,"dosage, efficacy",OPRK1,morphine,rs1051660
+dc0999d3e269657ca9443149674795ca781d25db,efficacy,CHRNA3,varenicline,rs1051730
+4e29d6b9bc3b090bb0fe0aa301d668ca62f20feb,efficacy,OGG1,platinum compounds,rs1052133
+4d86947a523bf35fdc5d6120cab4a19b6bcb2b78,efficacy,NCR3,etanercept,rs1052248
+b17150e91cd3199ee5f07fdf526f6238b2f5f714,efficacy,ERCC2,platinum compounds,rs1052555
+5b50f5818306fb038321299c85e3fd523da23608,efficacy,RGS5,leucovorin,rs1056515
+2de9772e54e30a83fc342d765eb611b34dee028c,efficacy,CYP1B1,cyclophosphamide,rs1056836
+1c47542a2bf8d7f4e27eab667a46b88b008a1473,metabolism/pk,POR,sirolimus,rs1057868
+6806013837f66020bcef091206063328eb0c174f,metabolism/pk,CYP2C9,gefitinib,rs1057910
+a363f949a80adc5d72388614431b9f3493d36468,efficacy,CYP2C9,rosuvastatin,rs1057910
+c5a400031bb46c4f6645584e0643eeb7b3698948,efficacy,ATP5F1E,etanercept,rs1059150
+a86472d0ab43360bb3c7c08321bb8e9e9f9048a1,efficacy,ATP5F1E,methotrexate,rs1059150
+e9ceceb141529c4ddf63bb7aa005de46266537bf,metabolism/pk,SULT1A2,endoxifen,rs1059491
+47060706758ed0928af17266ee155732eed94435,efficacy,STAT6,esomeprazole,rs1059513
+112a50e04c589241e593d2303e7862cbc08cb3e5,efficacy,CFH,ranibizumab,rs1061170
+9986946227a0ecf2b19b26cd4e69a81b074763d8,efficacy,ATP7B,platinum compounds,rs1061472
+1587858ee0ec56505afc6c2d3ca2d3ea6d242789,efficacy,TNFRSF1B,etanercept,rs1061622
+b3add35e5b74d0fcde0abb3661f5509ff5c7be94,efficacy,HLA-G,capecitabine,rs1063320
+6a0faeb246ae3975ecb668d40ed2ca4650b1c465,efficacy,CYP2D6,lamotrigine,rs1065852
+2b83dcc1eb88f481f1ccc0e468cd2ee4006839ee,efficacy,CFH,ranibizumab,rs10737680
+45e12a6b87f54269780192b11c44f26c17e158a6,metabolism/pk,OPRM1,cotinine,rs1074287
+ecdacf71b49d7752d658917a14f9f0bdd7e15427,efficacy,CHAT,galantamine,rs10776586
+5182a1a71a921cd8024bcd989bba0b4d24b0693b,metabolism/pk,ABCB1,methotrexate,rs10808071
+3139e23c2a3b81cbb96a3d78acb39d920cc77169,metabolism/pk,SLCO1B1,methotrexate,rs10841753
+81c30a0eef3a98768bf3726d6de37c01a8845591,metabolism/pk,CHRNB4,cotinine,rs10851907
+d3c29029289facb2f13ed719ca448e27d94a90a4,efficacy,FZD4,ranibizumab,rs10898563
+2e4ffad1bcf7570209098f5d1ca66b4e21e4070a,efficacy,PTPRC,etanercept,rs10919563
+b391b6300f023b55eec60e59ff832cf04a9cfea5,metabolism/pk,MROH2A,methotrexate,rs10929303
+b391b6300f023b55eec60e59ff832cf04a9cfea5,metabolism/pk,UGT1A,methotrexate,rs10929303
+b391b6300f023b55eec60e59ff832cf04a9cfea5,metabolism/pk,UGT1A1,methotrexate,rs10929303
+b391b6300f023b55eec60e59ff832cf04a9cfea5,metabolism/pk,UGT1A10,methotrexate,rs10929303
+b391b6300f023b55eec60e59ff832cf04a9cfea5,metabolism/pk,UGT1A3,methotrexate,rs10929303
+b391b6300f023b55eec60e59ff832cf04a9cfea5,metabolism/pk,UGT1A4,methotrexate,rs10929303
+b391b6300f023b55eec60e59ff832cf04a9cfea5,metabolism/pk,UGT1A5,methotrexate,rs10929303
+b391b6300f023b55eec60e59ff832cf04a9cfea5,metabolism/pk,UGT1A6,methotrexate,rs10929303
+b391b6300f023b55eec60e59ff832cf04a9cfea5,metabolism/pk,UGT1A7,methotrexate,rs10929303
+b391b6300f023b55eec60e59ff832cf04a9cfea5,metabolism/pk,UGT1A8,methotrexate,rs10929303
+b391b6300f023b55eec60e59ff832cf04a9cfea5,metabolism/pk,UGT1A9,methotrexate,rs10929303
+0ed8b0eddfa533b32275b7966ea7708d337d97ea,efficacy,MLLT3,cisplatin,rs10964552
+a49a4541d8abd06a40692e975ed86ca2bb33f644,efficacy,TEX10,duloxetine,rs10989064
+1de606f5a49956cbf880e616bb0112078837e082,metabolism/pk,ARID5B,methotrexate,rs10994982
+08ccfa1ad425c8c14eb1ef94ae9fcc2bcabb0a4d,efficacy,ADO,hydrochlorothiazide,rs10995311
+1ace100ff9733789010f0902e167e5ceef3104bd,efficacy,VASP,hydrochlorothiazide,rs10995
+ccdaf996e791c36db0ffab98358b35e7bec116f8,efficacy,RRM1,cisplatin,rs11030918
+94fd5dcab27eb513b398bb28a9beb3834ed429cd,other,SLCO1B1,methotrexate,rs11045821
+f6ca8b7ef5b2d996debb38cfa50fbe4be2717297,metabolism/pk,SLCO1B1,rosuvastatin,rs11045854
+7312222809cb365f34a4c44bdd897ec7569fd659,other,SLCO1B1,methotrexate,rs11045872
+cca5fabc4f8db4c67eaebde2c06eaca6e34220d8,metabolism/pk,SLCO1B1,rosuvastatin,rs11045873
+b1818265276cb946f409683d4ea4a2fe1fae47bf,metabolism/pk,SLCO1B1,rosuvastatin,rs11045874
+be72e23eb6e071bfbc4f00f364741ccc6abb1ce5,metabolism/pk,SLCO1B1,methotrexate,rs11045879
+ef859a634dde17b3ff1523419eaebe366cdaac6e,metabolism/pk,ABCC1,methotrexate,rs11075291
+2fa726ee8cbef1a044c5384bca26970558cec7f6,metabolism/pk,CES2,capecitabine,rs11075646
+ba951b5e11bc536db18d6f5d3b86e20620a1048f,efficacy,CHAT,galantamine,rs11101187
+7aced2e345bbe844c6173f2a71341d399cc779c9,efficacy,CHAT,galantamine,rs11101192
+8e47bd4c5dbf8450bc5a259d09e004977b7b8f16,efficacy,CHAT,galantamine,rs11101193
+a630e0ef076c4bd16ba32e2582f5f953f6a8af77,efficacy,GABRA3,lamotrigine,rs1112122
+4b8af031b6c428bf8b8ca9865edd3bec95806c68,efficacy,GABRA3,oxcarbazepine,rs1112122
+fc0401dc92c955bfb2f66279ba12409b9ab81eae,metabolism/pk,CYP2C18,lansoprazole,rs11188059
+9fd48a68d110f1bbdbdc0f9eec4a89967642bdd2,"dosage, metabolism/pk",CYP2C19,mephenytoin,rs11188072
+d8d052a1bdf127c47e121b98d3448a5553643f7d,efficacy,SLIT1,hydrochlorothiazide,rs11189015
+8f7dd5a128bcd1f2efd4643b653017c2532da86a,efficacy,HTRA1,ranibizumab,rs11200638
+cf040af2594e35e0998d9c67ab66f8391ffb43a4,efficacy,IL23R,etanercept,rs11209026
+8fa1050423424ac1160434d759fe1c5e391a9e52,efficacy,CMPK1,cisplatin,rs11211524
+742ed81c3c7f9576314135ceac10a0e21611ed39,efficacy,SLC22A11,methotrexate,rs11231809
+2d7db9a069a559ca3651fdc1c46413b1f65b2fd9,efficacy,KRAS,cetuximab,rs112445441
+fd7db697417246057f3f33645ada7ac61a863731,efficacy,ITPA,methotrexate,rs1127354
+b092b3be5e89667a306e3877c0f1ab9d2477fc33,efficacy,CASP7,platinum compounds,rs1127687
+0dc6e10808c7923ebb9bc34613d8503f523085ab,efficacy,DOP1B,cyclophosphamide,rs112783657
+5534efd8d87e5dadddc44cc30c32a5ebac9157e5,efficacy,TYMS,capecitabine,rs11280056
+014ba6d4e1736c1179a946af3313c9dd8a5af63e,efficacy,TYMS,cisplatin,rs11280056
+89d8a3aab86e036dbd369fc5d3aca79b8dadc962,efficacy,TYMS,leucovorin,rs11280056
+ae989d8fe5e7421d6a5b81ee80407a4c9d23bfb8,efficacy,TYMS,methotrexate,rs11280056
+dbd1a9ee32533df83d37517c4b289abf8ddd8174,efficacy,ABCB1,cyclophosphamide,rs1128503
+93212aff036393a22dc3eecbbf7362c1d211a756,metabolism/pk,ABCB1,gefitinib,rs1128503
+e735c47f06ef0ace23cf59d3d525fffd29c3df91,metabolism/pk,ABCB1,lamotrigine,rs1128503
+70f7f48c34f13d73a966668e52ce1135e9ed57f2,efficacy,ABCB1,methotrexate,rs1128503
+46bf04b107ca77cce9b8112344cd371be97d7fda,metabolism/pk,ABCB1,morphine,rs1128503
+a7cc0d8e8239eebc65f1aa5813524556f667f2cc,metabolism/pk,ABCB1,sirolimus,rs1128503
+f01b5695d6a2b1dc95ba35c584891248dc506a60,dosage,ABCB1,sufentanil,rs1128503
+ae06ef4e7ddcbf152e7630bd247be8be80d06bbd,efficacy,ILKAP,hydrochlorothiazide,rs113095083
+5f0598f5272652a8d3688cb2341eaeb4667a8c98,efficacy,LRRC15,hydrochlorothiazide,rs11313667
+091baa851aa69bc6df6b3f98cd85e7283f65ffa8,unknown,SLC19A1,methotrexate,rs1131596
+7fe0f06c40e0101487ece1c5d70b6bae331a1ade,efficacy,ERBB2,carboplatin,rs1136201
+f33bf1eeb5b72c1560846e876e4e0f82b85ae9eb,efficacy,SERPINF1,ranibizumab,rs1136287
+5c0aa25c5afc87de3fa5d15b7dac2869f88bc55d,metabolism/pk,SULT1A2,endoxifen,rs1136703
+74bd39479258551f7c6be86a3a088cee95e481f7,efficacy,CFTR,ivacaftor,rs113993960
+80eb069a7981b239a8e16e1570d663c8ea24a435,dosage,TPMT,methotrexate,rs1142345
+301ad2dff4806c40eeda833a5bc58409c663cd6b,efficacy,IL1B,aspirin,rs1143634
+c14ad6f58227ed90203202e0bb5bcca7136f5c25,"dosage, efficacy",IL1B,morphine,rs1143634
+0cc3e77e150aea5d1c29753d4b2214bafd62266a,efficacy,NQO2,cyclophosphamide,rs1143684
+a96c3f76491640fad29626fb10cf87178be2d93f,dosage,TYMP,capecitabine,rs11479
+36017133d449660a8308f1ee1e81a061e25727b7,efficacy,TYMP,cisplatin,rs11479
+fe504bddd13e822da9d01a14fd1e7895d83750c2,efficacy,GGH,methotrexate,rs11545076
+2928ddb91ca8d5af15361374af267761fc8b58b8,efficacy,GGH,methotrexate,rs11545077
+293056e793939a3c48ddac3a357dda7633f3a06c,toxicity,GGH,methotrexate,rs11545078
+9057ed20f326e8541849082b6fcfb0994e7620e0,efficacy,EGFR,cetuximab,rs11568315
+4fdf0d17633e035c3c58d660cde9e216bd38ac22,efficacy,EGF,cetuximab,rs11568972
+b8e377cfd01e9b08dd5119dee0949cfae3dbc8d3,efficacy,EGF,cetuximab,rs11568993
+c18342aaefaa2b3653694f3ebf56e645f4e48486,efficacy,GABRA1,lamotrigine,rs1157122
+b9ea4a5f4e36b063a5302f4e8cd97b6dc12acfe7,efficacy,GABRA1,oxcarbazepine,rs1157122
+b0a586e75cf98d445f7ed220a80e8fe2eae6ccdf,efficacy,RGS5,ranibizumab,rs11580141
+ddda8e4d591cf9b33349e836fdede9df53653d13,efficacy,GAPDHP64,etanercept,rs11586238
+26ae447656e02b24740a721cf67bc5b591293726,efficacy,ERCC1,capecitabine,rs11615
+d545720bb1e5ec000f1fa4de5f64b8afad7b7f25,efficacy,ERCC1,carboplatin,rs11615
+f9842c6be2736db222652457933cc767fed4a139,efficacy,ERCC1,cisplatin,rs11615
+92171e8d005a7c3a75849eed820af39990abdac7,efficacy,ERCC1,leucovorin,rs11615
+8c827e9d4bbdb261216d28ccfe24acc7009e557d,efficacy,ERCC1,platinum compounds,rs11615
+9b77fb1710f732b5129cafacb516d4593f6e4333,efficacy,FNTB,carboplatin,rs11623866
+577c7d80a0dec06608e8b8f7c1d87342541f3570,efficacy,SLC5A7,galantamine,rs11685873
+60c8f3263ea58b9ff91ae6399b879e0331bd3589,efficacy,MEG3,platinum compounds,rs116907618
+d2086cdc1ca1b4307a235d4dd73ae87aecd0051b,dosage,IMPDH2,methotrexate,rs11706052
+899b8c9c6fd8f68d971fc7d2ad8a49727dc6a3a4,efficacy,AREG,cetuximab,rs11725706
+37af12bc3442d2cec294f4d5e3ef5da2b0b1e0db,efficacy,KMT2E,duloxetine,rs117986340
+846902c9e8984adddb2882be3724e669c886104e,metabolism/pk,CYP2C19,mephenytoin,rs1187513719
+1903fdc5a83fd078b42450a224da1818090316c2,efficacy,AREG,capecitabine,rs11942466
+2415d3b8475187e88493bb884fa41235948c4a1a,efficacy,AREG,cetuximab,rs11942466
+2f3b5eb8f0603e91ac184ea592c1d1b98a45e807,efficacy,CSMD1,hydrochlorothiazide,rs11993031
+1f242440e369ef9509609b1736b51e9ecdb07417,metabolism/pk,ABCB1,methotrexate,rs1202171
+f26df050dd5682c652d8ae5c8ea869b1f75d79f2,efficacy,PEAR1,aspirin,rs12041331
+d2b20302dddc980f909953612100d8cf0169c597,efficacy,CMPK1,cisplatin,rs12090346
+eabeae2329630ab6bf619a95f01bfc292ed04635,efficacy,CCT3,ranibizumab,rs12138564
+b0eabb687242fc0b658a3eff2566720c986b08d2,efficacy,MTOR,carboplatin,rs12139042
+954c015b588100cb5f06da95d8d19927d53fa047,efficacy,MTOR,cisplatin,rs12139042
+398f279bc19d749ca624a58dda66691f3499371b,efficacy,EGFR,gefitinib,rs121434568
+aeff131f5e77ded5929474e537f00b0fee64392f,efficacy,CFTR,ivacaftor,rs121908755
+540e5dbadbe665ecb2f156682d8ee48eff4ed5e1,efficacy,CFTR,ivacaftor,rs121908757
+5e185ebf17a35ad89f335759a6b8dce3e5c72283,efficacy,CFTR,ivacaftor,rs121909005
+58607e900d7ad748173bfcb62634427889c6b811,efficacy,CFTR,ivacaftor,rs121909011
+e47157b0462054d5af2f6261f5394c22963c5c38,efficacy,CFTR,ivacaftor,rs121909013
+d80f088d9969b65cf1c01d94f3fe7df12d5550e3,efficacy,CFTR,ivacaftor,rs121909041
+eda577a2fc386910ac93c72697c52b00821bc53b,metabolism/pk,SLC22A1,morphine,rs12208357
+ba900212cab61532510b848532ca66e957c0e41b,metabolism/pk,OPRM1,cotinine,rs12209447
+4d5ffc98cf07dbfaff44353196f3a40980f09b5d,efficacy,SLC22A16,cyclophosphamide,rs12210538
+62d02a9abbd70e4a330cdb3a77eb13fe013c5f52,efficacy,SLC16A7,methotrexate,rs12231740
+2c58554f2ac6d842dbcdb55ec96eb03a3331939c,metabolism/pk,UGT2B7,carvedilol,rs12233719
+effa94ef3faa7a1e656f2ad97bc3d02104844ba7,metabolism/pk,UGT2B7,morphine,rs12233719
+976e5fd3745c3d5e10a40e142e6ea7b4c86ea1cd,efficacy,CHAT,galantamine,rs12246528
+f99cab3fdf536ed3716d64cf7b3ce0b5b1398c3b,unknown,CYP2C19,aspirin,rs12248560
+6d23ca9d90e24410c4fc93d359e80f5977f05e4c,"dosage, metabolism/pk",CYP2C19,mephenytoin,rs12248560
+9a3388ee092d737a69f9675e32448c46b5449c61,efficacy,CHAT,galantamine,rs12264845
+a7309c964c5a22836bb768fd3f390556ec5fafc9,efficacy,CHAT,galantamine,rs12266458
+a71bdb2a5de4916f33b0d4eccaa644086a47169b,metabolism/pk,SLCO1B1,rosuvastatin,rs12305884
+f01b598c3b04425eb53d347ff63c083d84a8479c,efficacy,CASP7,platinum compounds,rs12415607
+ec605095e72ede82bb1bc5706e37cc2c8c605851,efficacy,SLCO2B1,rosuvastatin,rs12422149
+89d8a296225ad405dc1fa8abbaf609bfb1eb7b7e,efficacy,SCAP,rosuvastatin,rs12487736
+23972a25d9c95a5a6fdb68e8231a94add23ea6ab,metabolism/pk,ABCG2,methotrexate,rs12505410
+10e0794ba3038aec98552b4778983a82580a6687,efficacy,TET2,hydrochlorothiazide,rs12505746
+23ecc98bfffcf32838f1a28ae944201ad796eaab,efficacy,C5ORF56,hydrochlorothiazide,rs12521868
+be51c4cd50ea2860ba314e55444ce25cc528fc72,efficacy,PDE3A,hydrochlorothiazide,rs12579720
+a3b743b27a36a36ef47282f88b491c71bada78da,efficacy,ATP10A,duloxetine,rs12595802
+95290774b8a0949794c3dd19b8eba706dce9b45f,efficacy,MIEF2,duloxetine,rs12603700
+8bbfc903f8f1dced996d5d543d6fdb777ea3d9eb,efficacy,GALNT14,cisplatin,rs12613732
+8d55a47ea1228225f237313cd4fb7b133ac58ecb,efficacy,ZNF385D,duloxetine,rs12630569
+e0b0819f59abb7538aab6714f83558b21225589c,efficacy,HLA-E,etanercept,rs1264457
+ae48291fe66fbafcc5f80173dd0037e02afa62fc,efficacy,HLA-E,methotrexate,rs1264457
+0f99cd15dc281e5d7a4da2f0b2b8a5cf8ce8c6a4,efficacy,SKIC3,duloxetine,rs12657120
+6efa83cba90dcc7e6c29733e04c24c6d61f7794b,efficacy,SLC19A1,carboplatin,rs12659
+bba27e18af90b43893fb75ec3ecdd5129f350d7f,efficacy,SLC19A1,cisplatin,rs12659
+0e9bca5e89ebb4302dbd94486a4a1ba58ace75d6,metabolism/pk,GGH,methotrexate,rs12681874
+6b8e6c10463364b89cbebcded4cbd1e6211aafeb,efficacy,EPAS1,ranibizumab,rs12712973
+38651fa6097808e8dccef98c1536a46e6f6f7bf5,metabolism/pk,NR1I2,rosuvastatin,rs12721616
+d06c6b9f89c9fd2b7b810aea721781a552104c24,efficacy,CYP2B6,cyclophosphamide,rs12721655
+d2a21e4b8f0e63a2755467d824b9bf9646e7ba84,"dosage, efficacy",TAOK3,morphine,rs1277441
+6e3e0350cb6788b575e8c2f6134d94d900c75fd2,efficacy,RRM1,carboplatin,rs12806698
+9541cb07634c2d98e8062b59ffa589d849ff0fb5,efficacy,RRM1,cisplatin,rs12806698
+430ebff1f1eb435ae8db13e5c51077eb9132c43a,efficacy,FLT1,ranibizumab,rs12877323
+cbe781c7c30f0233d5be44de04850cda291408ea,efficacy,ATIC,methotrexate,rs12995526
+ec89924a2b1c490642e5bc3f4419cc10460d52dd,efficacy,GALNT14,cisplatin,rs12999804
+add0aca25fbae9b5ac2ab523228151e6bfb31c34,efficacy,REL,etanercept,rs13031237
+daa72f707f50400326f898659da12a9ce27984a6,metabolism/pk,NR1I2,cyclophosphamide,rs13059232
+1340467fc4831f290e155c0802efd9e9e85da6df,efficacy,ZNF385D,duloxetine,rs13093500
+c2092c6a8feb95e3519e478c76bc410a2d6665c8,efficacy,AREG,cetuximab,rs13104811
+08c82344e2f1119d34314f5302942369da7636e3,metabolism/pk,ABCG2,methotrexate,rs13120400
+e236cf4f26f963b918873c1578a5ab6e8e543aef,metabolism/pk,ABCG2,methotrexate,rs13137622
+14a7aab4c975cdfeca83d0692b125e59ddc52892,efficacy,ERCC2,capecitabine,rs13181
+9750813debd3bd4789d80eab97fcb0c535ec2d06,efficacy,ERCC2,cisplatin,rs13181
+7169dfdf3d777e354b62ab89c37d424ac48e4069,efficacy,ERCC2,leucovorin,rs13181
+4891452214b3bb87fdb5bf10a977afddf8ac9113,efficacy,ERCC2,platinum compounds,rs13181
+022da7ab111dc7483a9e185be917815084d745be,"dosage, efficacy",OPRM1,morphine,rs1319339
+004f4f7a2a74e9b9eb5d10921170b9de9f85533d,efficacy,TREML4,duloxetine,rs13204353
+9f24edec13270699615a05720848bfa2420ce662,dosage,OPRM1,sufentanil,rs1323040
+1dc0dad611784b02fbc8ff56e22467812f191f72,metabolism/pk,ABCB1,methotrexate,rs13233308
+a014e13a0290e6e6829b35a343de4fa0a0d34e2d,metabolism/pk,NAT1,cotinine,rs13253389
+208c4fb00ac4d1cd70d8026455952a2bd6df8226,efficacy,CFH,ranibizumab,rs1329424
+556392f10c6ba0a6f9edbac0c3a8d1e6a8ec939c,efficacy,CFH,ranibizumab,rs1329428
+8d28b4edc698e76cbcdf27e57d5c84dd28ecade0,efficacy,WWOX,cisplatin,rs13338697
+6223d61021f38de7b7299fab7484a926f090d9f3,efficacy,CERS6,etanercept,rs13393173
+0ef762c3b41c695cafb186544e0372adfc179e1d,efficacy,HLA-B,etanercept,rs13437088
+e586cfacccd6da49b96e49e7dc9b4ee240cb3214,efficacy,WRN,platinum compounds,rs1346044
+01fc520af346088d3b2bdeb8f19b99907a004532,efficacy,AREG,cetuximab,rs1353295
+6ed1caca73ed4da59715093b9d613adb966a23c8,efficacy,P2RY1,aspirin,rs1371097
+0a7f8a846f04d1df98ec21e688c849379e7e6e4a,efficacy,EPAS1,cyclophosphamide,rs1374749
+e515eb4d7cbdc0b44955525805587e182c762db2,efficacy,CSK,hydrochlorothiazide,rs1378942
+deaaec1a9d81e447f470c9b1cce1126b315d41f2,efficacy,ALDH1A1,cyclophosphamide,rs13959
+688592abd2e332801ec36337beb7b2b7df413467,metabolism/pk,CYP2C19,mephenytoin,rs140278421
+0b822e1e026f3cffd1008409bffed51f860b9708,efficacy,CFH,ranibizumab,rs1410996
+9a9e8eeba706dd3cbd839bccac89b411b12a4adb,efficacy,HMGB1,platinum compounds,rs1412125
+26e7ceeb7dedd533f4ebc74b9ac6d273fd542933,efficacy,VEGFA,cetuximab,rs144854329
+97852ec18f7e571fd72ca857e0d37070ae6c008d,metabolism/pk,CYP2C19,mephenytoin,rs144928727
+4c97b73125f4704d7fbb9478dd3070e92b56d8b3,efficacy,ABCC2,cyclophosphamide,rs145008610
+d2f0e1c3aac4881430025d16a16b025c21a5a169,metabolism/pk,CYP2C19,mephenytoin,rs145119820
+6ae855bb257d25bea6d61d4c918a123f32c04aec,efficacy,FGF5,hydrochlorothiazide,rs1458038
+2e306f89ff7a9b1dbb939c808b8503805960dded,metabolism/pk,SLCO1B1,methotrexate,rs1463565
+36a68bee9079c4b65ca1ef2262a55780cda05a26,dosage,ABCC4,methotrexate,rs146708960
+a9002138640061e629a2187ee2289bab6b6b65e4,efficacy,MDM2,platinum compounds,rs1470383
+61425d7a287251b81e0fec0e856c38efac1acb86,efficacy,MTHFR,methotrexate,rs1476413
+9c3212c6b332f475c66d409637effa0b31fb28b9,efficacy,XRCC4,platinum compounds,rs1478486
+f9145ae023ccff5317837e3ec5862f44bd7ce0b5,efficacy,ABCG2,rosuvastatin,rs1481012
+fe5ecc0773776d72c9f482c45fbea626120e57d0,efficacy,FBXO21,cyclophosphamide,rs149212925
+c146b3236d185a021e34c2c247a04c8edee4c5fb,metabolism/pk,MTRR,methotrexate,rs1532268
+675b1b4f8cd3449b049f0a64c5b76d925f956379,metabolism/pk,FPGS,methotrexate,rs1544105
+c0de91a1d858068054190593c834718c9068e947,toxicity,ADORA3,methotrexate,rs1544223
+a780ff76350898b1329364851216263f451aad6b,metabolism/pk,CYP3A5,sirolimus,rs15524
+7af96a4ecc261b236402a2a08a64b9ab9329dd31,efficacy,CFTR,ivacaftor,rs1554380493
+53eea81f9c61211a21b5088c2ca201b916ee114e,metabolism/pk,ABCG2,methotrexate,rs1564481
+79f74166abd4709bcde90c7795d1af7e614e5d9b,efficacy,VEGFA,cetuximab,rs1570360
+d9af1af168e63a9820091eb64c935f63c25c225e,efficacy,VEGFA,ranibizumab,rs1570360
+7c75220a262988c118086fc507642e3300707447,efficacy,HLA-G,capecitabine,rs1610696
+85443a5810a2f372c951e4d3ff81dfe5099ce36d,efficacy,MTRR,methotrexate,rs162040
+820ffdef5a7c3cd075073811f722111b90c2d9d9,efficacy,EGLN3,cyclophosphamide,rs1629140
+0c85015d51ca8e37acf087241bccf5cc08ba620f,efficacy,DHFR,methotrexate,rs1643650
+6b0b980b83588052c8ac3754df95aea6568b3dc4,metabolism/pk,DHFR,methotrexate,rs1650697
+cfb5407b15ba8bb476bef40a34bc7f959b8175ed,"dosage, efficacy",ARVCF,morphine,rs165728
+cfb5407b15ba8bb476bef40a34bc7f959b8175ed,"dosage, efficacy",COMT,morphine,rs165728
+b7f89446830f1c62e36d9ec6ef8ac8ee78f61443,"dosage, efficacy",COMT,morphine,rs165774
+d388b545fb2ea97640361f55f516b3e4a8cba711,efficacy,DRD3,duloxetine,rs167770
+22412b7ac76d057e51313ed8d934f0fc783e6c4c,toxicity,ATIC,methotrexate,rs16853826
+b067a5c9eebb81063b29f5ca43fefcdbfc9e6e88,efficacy,ATIC,methotrexate,rs16853834
+721b1a90b27e15f8f40d33485372c07f97b8b3b1,efficacy,OPRK1,morphine,rs16918875
+eaec2914142e91f2ba9032a05b623f516d0f7c10,efficacy,IL1B,aspirin,rs16944
+b23d6ad9bb397750caff43747f5dccdef2bbcb25,efficacy,IL1B,lansoprazole,rs16944
+585e3dcb664b4bcfa66b1662aa1272650b1bdc82,dosage,IL1B,sufentanil,rs16944
+92a3b009ef407b88ae8f0195514ce8899aa38787,metabolism/pk,PKD1L2,methotrexate,rs16954698
+ca8a6681abe5def0b471106a7056bd05fd3667e8,efficacy,GSTP1,capecitabine,rs1695
+8269c42fe012d6d48acd98f207b646bcb2244833,toxicity,GSTP1,carboplatin,rs1695
+b7761e2322b6d9fd0c941c8e1ea135c82d7ca5f5,efficacy,GSTP1,cisplatin,rs1695
+d49f192c1381445ed39ad48f6bdd1ead5bb4cc6c,efficacy,GSTP1,cyclophosphamide,rs1695
+01ef86622501e3bb2b64c278c15f0b58d6c33a82,efficacy,GSTP1,leucovorin,rs1695
+b2f2e75a1ee8ee38238266bfb4cacdb101dd6aa7,efficacy,GSTP1,methotrexate,rs1695
+2fc09093be3767dcc0972c13b3a5b6c8fc95ad0b,efficacy,GSTP1,platinum compounds,rs1695
+89da6fcf04478874db5a256cfaa8b49b3cb60c0d,metabolism/pk,CHRNA3,cotinine,rs16969968
+89da6fcf04478874db5a256cfaa8b49b3cb60c0d,metabolism/pk,CHRNA5,cotinine,rs16969968
+ea49bc33dc198d6229384f155442213fbaf4183f,efficacy,CHRNA3,varenicline,rs16969968
+ea49bc33dc198d6229384f155442213fbaf4183f,efficacy,CHRNA5,varenicline,rs16969968
+3b8a9bcf0948dff8e9afc8031bb675fea40ce9fd,metabolism/pk,CHRNA5,cotinine,rs16969968
+f5792248abab01675da46d6fac5ce1c67fea2b13,efficacy,CHRNA5,varenicline,rs16969968
+964d692d0251f509fb272f627ca919058dd07427,metabolism/pk,FOXA3,rosuvastatin,rs16980091
+ce5008d8b9181165f85949c0dfd070d59ddf5ff0,metabolism/pk,SLC19A1,methotrexate,rs17004785
+93223633297839d45cb28642ac2e77d1a6758e6e,efficacy,ADORA2A-AS1,methotrexate,rs17004921
+862bb2fd9d50c53ac7bf6d21f425b9b9854ef8fa,efficacy,HLA-G,capecitabine,rs1707
+3097352b863230fb1df0919956f34ccf2fc6bdc1,efficacy,HLA-G,capecitabine,rs1710
+6a98021da08d37090eb668921de62aae34b75453,efficacy,USP24,rosuvastatin,rs17111584
+a4dfb424a88b5c9c41cf0504b12ba73b6265cc7d,efficacy,ABCB1,capecitabine,rs17160359
+0bdabd9812fa33c9ff69a3ae235746c87d9295bf,"dosage, efficacy",OPRM1,morphine,rs17174629
+4d9adb22a661c5f81cdfaba12179725b28019fd0,efficacy,HLA-G,capecitabine,rs17179101
+d3112705b7a963729154c894e6c5ddf5b758e327,efficacy,HLA-G,capecitabine,rs17179108
+1bb76050fedbc77a9df66fec65af039f4e37130b,efficacy,SCN2A,oxcarbazepine,rs17183814
+e9281a658b3518eb17c73c26ba2f579888574557,metabolism/pk,ABCC2,rosuvastatin,rs17216177
+69f0f4faa5b0574294aec29c94089e9e6022b85a,metabolism/pk,ABCC2,rosuvastatin,rs17216198
+a71fd48f67ca2a7a4cd141b75277fad78b8d6a4c,metabolism/pk,ABCC2,methotrexate,rs17222723
+fee53eee1ea2832c9a2439fc2bcbf172212bde65,efficacy,EYA4,etanercept,rs17301249
+b72808d5328270026a699711c85cc733222cd8db,efficacy,MECP2,cisplatin,rs1734787
+e3a21c6036124ba508f115706ca1aa5002f14b86,efficacy,MECP2,cisplatin,rs1734791
+abc994287050df9c09948e3e214ca00267ecbf15,efficacy,MTHFR,methotrexate,rs17421511
+ef3bc0322bc7cdf845501ad3bd1e3e6970ec84d0,efficacy,PTEN,capecitabine,rs17431184
+756e9ab1f5d35dbc214b661a0b7ae4c61b94879a,efficacy,MECP2,cisplatin,rs17435
+471490f76ddad0dbc071185f03b2eb1a3f9bfbad,efficacy,FEN1,platinum compounds,rs174538
+f83c30a65b360ac45193fe14d1c33f97e24b664e,"dosage, efficacy",COMT,morphine,rs174696
+6d71868ccaea38aaf5a117a1125449f356ac838b,"dosage, efficacy",ARVCF,morphine,rs174699
+6d71868ccaea38aaf5a117a1125449f356ac838b,"dosage, efficacy",COMT,morphine,rs174699
+b0cf7fdbc678b39397e7aa36a43ad87249c8ae67,dosage,IL1A,sufentanil,rs17561
+0aa48469dbb1e464144bea9be1ed16b1dba06311,efficacy,AMPD1,methotrexate,rs17602729
+2992abd11a6d5d3c4ba04b19b558fe95c6bac84c,efficacy,ERCC5,platinum compounds,rs17655
+f9d86b1a0f2b61ccbb2be7061eeee618c96802a6,efficacy,KCNH7,etanercept,rs17716942
+c28e8c49625df55e85d59651b64b8b70f2a2c3f3,efficacy,ANO2,duloxetine,rs17724452
+a3c4f27f488b13e5d9aa1bcf45c26e117c2b5f07,efficacy,ANO2,duloxetine,rs17724464
+7f6e4cd6f26c679df7c300d244696d7be96fc46f,efficacy,ANO2,duloxetine,rs17724494
+fe1ad68c9da69165a2ad22b7a3217478b16611db,efficacy,ABCG2,methotrexate,rs17731538
+286ae302e2ac03168e7cbc277e52450dd5a22d7f,efficacy,TTC6,hydrochlorothiazide,rs177852
+8280d84d738f7f549212a53a42d4337ee05f3457,efficacy,ANO2,duloxetine,rs17786394
+dae51d9c3c1b938cd9464d0036a629961684d3b1,efficacy,ANO2,duloxetine,rs17786400
+a69f840f9f6b60b9b259b9ccf4464b2ad27b0567,efficacy,ANO2,duloxetine,rs17786412
+a7ea7a0e73443022072e02bb5cd09e9d907d8973,efficacy,CCL11,morphine,rs17809012
+19d3c7ae125a233eddb98ce2906e4a9ea2036e08,efficacy,TNF,etanercept,rs1799724
+df590d5818300ff462f05988c99aa8e77cb5882e,efficacy,TNF,lansoprazole,rs1799724
+0d9dfaeffc0d52c54dd3b99110b772448d12e1b0,efficacy,XRCC1,carboplatin,rs1799782
+0cbfb27f6c82933153edaa5c37b40b8c7b71985d,efficacy,XRCC1,cisplatin,rs1799782
+25b1e3215bd5da5036e1b21f184541bec0450fd1,efficacy,XRCC1,platinum compounds,rs1799782
+43544145677c30c13b12e85a2c3382247481dee4,efficacy,ERCC2,capecitabine,rs1799793
+e39aed665988503b060bee578a36037724d29a6a,efficacy,ERCC2,cisplatin,rs1799793
+8f7962de33d1cbfb308517aa7ca937f856d4f5fc,efficacy,ERCC2,methotrexate,rs1799793
+f011ccd46c752e621930dafb648ca73688a07e2a,efficacy,ERCC2,platinum compounds,rs1799793
+0f14da669f2011fa01e4eaad07d49652a5b4b1dd,efficacy,ERCC4,platinum compounds,rs1799801
+93c693b756f39bb4866834d1330c9d02f3d8cc08,efficacy,CYP2C9,rosuvastatin,rs1799853
+1084e35507038c6c67bd2c8e3ede00183591a7af,efficacy,TNF,etanercept,rs1799964
+db3dbd94ca927dc16b31b1e5ac2ecb98a50ac359,efficacy,TNF,lansoprazole,rs1799964
+35ea167a7763c561b09f99021e1bbb06d62bfa95,metabolism/pk,OPRM1,cotinine,rs1799971
+229deff6fdf517567a79136f55b23571f9573c32,dosage,OPRM1,morphine,rs1799971
+c4728694eab4939b47a7b618db62e25d43f23cd1,dosage,OPRM1,sufentanil,rs1799971
+dcb4100bf796afceefdd18e0d3087e626c89b699,"dosage, efficacy",OPRM1,morphine,rs1799972
+ffadcd0eded092c3f123871cb4dfe15c99dffed9,efficacy,NOS3,cyclophosphamide,rs1799983
+74d5cc42646652e07ad7d9a8ad3d9b19c71aa4a3,dosage,TPMT,methotrexate,rs1800462
+402888239b71c883d992eaf949dafdbc3153698c,efficacy,TGFB1,etanercept,rs1800471
+1376f39dcedd542ac66e1c5a486f75eb61d99ad3,efficacy,NQO1,cyclophosphamide,rs1800566
+88d310702c9f2a02971cb67c6b84b4e1c9ceb2db,efficacy,IL1A,aspirin,rs1800587
+fc3509d87199517a2b4c4e9d46bad9745dfec3f9,dosage,IL1A,sufentanil,rs1800587
+590aa6e0d796c44c5332fbcfbd8144d058783fc8,efficacy,TNF,aspirin,rs1800629
+d326b30b8bc475af07ef9590977f152fccd86eba,efficacy,TNF,etanercept,rs1800629
+0b1cb6eda9990a8311fa4a807898249a0b9da7a9,metabolism/pk,TNF,sirolimus,rs1800629
+78332afcbaf6c101d2fb2a01038f8c265e57ad49,dosage,TNF,sufentanil,rs1800629
+5bdd22ced18dba0a8726e072776e22baa7e972c0,efficacy,TNF,etanercept,rs1800630
+048830847c3904877f4da060a53a631f1ece3033,efficacy,IL6,aspirin,rs1800795
+242c2a11945f1fbdf8c552861b41544416dbfba7,efficacy,IL6,etanercept,rs1800795
+f60977a3c49d8578528d8a6f48127e909bc23382,dosage,IL10,sufentanil,rs1800871
+11e738f8a4516043095e9368929c95f6f469e223,dosage,IL10,sufentanil,rs1800872
+e8e09d00ae7889f94963c384cfb686e6555456df,efficacy,IL10,etanercept,rs1800896
+09c23eec8a9f1022bb3872352520d7e509b97640,metabolism/pk,IL10,sirolimus,rs1800896
+c59fc69832c73f81a6b3bbbf9982b7e9f3e1dd8c,dosage,IL10,sufentanil,rs1800896
+2b6160fdf241a11b56587e23f925956723da0b93,efficacy,GGH,methotrexate,rs1800909
+ea1c7a230f0ee8e265ce30c2f44c35252027d9f6,metabolism/pk,ENG,methotrexate,rs1800956
+61a2fdbe0b5a98d5f1c16c49b515deb9bcccd336,efficacy,XPA,platinum compounds,rs1800975
+b1bc3b94cc2f91913e4fcc16d2375d2f8cc7c440,efficacy,C1ORF167,methotrexate,rs1801131
+b1bc3b94cc2f91913e4fcc16d2375d2f8cc7c440,efficacy,CLCN6,methotrexate,rs1801131
+b1bc3b94cc2f91913e4fcc16d2375d2f8cc7c440,efficacy,MTHFR,methotrexate,rs1801131
+0fa1a2c46f91d86ae56889fbc78dd57d3fec2ebf,efficacy,MTHFR,leucovorin,rs1801131
+9d012915a99cf863923e78313469d5c1dbd5ab13,efficacy,MTHFR,methotrexate,rs1801131
+ff73931aab2396d943a8176620284790f2fc4996,efficacy,MTHFR,platinum compounds,rs1801131
+61d3bd4d10bd34cdcd756a8a950634390d143f94,efficacy,CLCN6,methotrexate,rs1801133
+61d3bd4d10bd34cdcd756a8a950634390d143f94,efficacy,MTHFR,methotrexate,rs1801133
+fe58696eadecc4ee111ac33290a029291c196062,efficacy,MTHFR,capecitabine,rs1801133
+78eeed9704e4b411a5f863ea82c129072d40730c,efficacy,MTHFR,cisplatin,rs1801133
+725df3a9237a8b5742e767a37c669e74441dff3b,efficacy,MTHFR,leucovorin,rs1801133
+9e84e25af587ea23b6780d9372520a07996f11c5,metabolism/pk,MTHFR,methotrexate,rs1801133
+3651b4ad8354ef9568fa21110a8a096fb678c160,efficacy,MTHFR,platinum compounds,rs1801133
+197bac7dc63401fd7755a39826a62de3f06c8faf,efficacy,CXCL12,cyclophosphamide,rs1801157
+7092fc342bc796ecb1b1db75397b4dabbebc025a,efficacy,DPYD,cisplatin,rs1801158
+2d21542e301b090db83b888e1906dafe1698b9c9,efficacy,DPYD,capecitabine,rs1801159
+5f9b4b3ce94c0737544da204884bd1daabe1b93e,efficacy,DPYD,capecitabine,rs1801160
+fe20aa4648925363a2673d82f04d51e42bbf961c,efficacy,LPL,rosuvastatin,rs1801177
+cbebeb14f2b06d5de0f3b4c52dded3d8103abcc5,efficacy,ADRB1,carvedilol,rs1801252
+313b164a11cab2273fdc1374c3da64e2f8972c00,efficacy,ADRB1,carvedilol,rs1801253
+2d9da81eda78d60c87157bfbac5b273bb422f6a9,efficacy,ADRB1,hydrochlorothiazide,rs1801253
+226b0295781a9f4b60d8da9f9f3425b81f90a516,efficacy,DPYD,capecitabine,rs1801265
+c2e6b2a7c5b7e6947e9e6c255fcef0e17c90a11d,efficacy,CYP2A6,varenicline,rs1801272
+5b081a428052ec80720af109a7ab8764b28e6b65,efficacy,FCGR2A,cetuximab,rs1801274
+0592cfd01f0758e7962cad1ebb9b6c600df4fc3c,efficacy,FCGR2A,cyclophosphamide,rs1801274
+7ed5e1216a2e1d3036443813be92fd386c2a5cb4,efficacy,FCGR2A,etanercept,rs1801274
+8b31f652680385ed05de0d67a955b9163998e4de,efficacy,RAD51,platinum compounds,rs1801320
+da622d4235f6416dcd3d29db16f0ab54fc7a6e3c,efficacy,FASTKD3,methotrexate,rs1801394
+da622d4235f6416dcd3d29db16f0ab54fc7a6e3c,efficacy,MTRR,methotrexate,rs1801394
+d1542123777f6d4698c2dc61f2e8a74dfd5bf64d,metabolism/pk,MTRR,methotrexate,rs1801394
+eb99fa3e58473754c853c85f94409a16092f9b6a,metabolism/pk,MTR,methotrexate,rs1805087
+682f315023cb43c0fd908888111fd78ad035c547,metabolism/pk,RXRA,rosuvastatin,rs1805343
+d839d4f90e6704438d5dc0f9c873579a7854b5fe,efficacy,TOP2A,cyclophosphamide,rs181501757
+9a9ae6f9cee2bb7455eb5e5efd8e7dc8f30277d2,toxicity,TYMS,capecitabine,rs183205964
+ed43e2c480263ec641409503ceed6e0a92bed3f1,efficacy,RRM1,cisplatin,rs183484
+bb42ff4cdcb8a2c85eac3e9103e24c5186d3909e,metabolism/pk,CYP2C19,mephenytoin,rs183701923
+98e4b7c377fa2560ef8ca0fbaced22c88d4686c8,efficacy,HOTTIP,platinum compounds,rs1859168
+b3c28672781496b64bb3939e3273f28c985cbcb3,efficacy,MSH2,platinum compounds,rs1863332
+f2387a1102b7ee87c1b309e2313dad6b32257f6a,efficacy,XPC,platinum compounds,rs1870134
+aaa414ec461b6aa123a7f6c6341b9d4438e88b8f,efficacy,KDR,cisplatin,rs1870377
+a99979253bbb33796e2ec7560c088194bade7ca1,efficacy,HOTAIR,platinum compounds,rs1899663
+d39104c644b7e66fcb773564e6b10f6d14356db4,metabolism/pk,UGT2B15,lamotrigine,rs1902023
+4ba02fd04879d286a087b2e0f959f351c92809c8,efficacy,UGT2B15,oxcarbazepine,rs1902023
+0346fba1fe0cfd074d0a841640b5b9d8d8d9f406,efficacy,CHAT,galantamine,rs1917818
+7d3ba804a25c412ad062585003b79e7ce8c64329,efficacy,CFTR,ivacaftor,rs193922525
+b3f58080152b03ce8924e2bc29cdbbbd5a772961,efficacy,SHMT1,leucovorin,rs1979277
+af8a5dc9e7df05d77c6acdf92a06660f53e8fb47,metabolism/pk,SHMT1,methotrexate,rs1979277
+a12ae339273f473522e66b175bf51febf0d6e767,efficacy,CD28,etanercept,rs1980422
+df3d21dd89bd6c2d70c17a3c5935f397400a094e,metabolism/pk,ABCC2,methotrexate,rs2002042
+3add23fbefed889ec7b7d44ee74b9307d3e60f08,efficacy,VEGFA,capecitabine,rs2010963
+b6029ed50eacbea43a995e2edc6d1e1af38dc034,efficacy,VEGFA,cisplatin,rs2010963
+7ca559480158341321b4d9a8758ed903b8b21a18,efficacy,VEGFA,cyclophosphamide,rs2010963
+52973f7496003bd4367d72f5bde62b04d70be1ab,efficacy,VEGFA,leucovorin,rs2010963
+9a17a0542ccfbfe22ac83fc00b13a4f0fa37a0eb,efficacy,VEGFA,ranibizumab,rs2010963
+073b01de4364cf131f16dc892c838485ca691bc0,metabolism/pk,UGT1A4,lamotrigine,rs2011425
+85454f633c241ccdd20a50fcefc26f004296b189,efficacy,UGT1A4,oxcarbazepine,rs2011425
+8ab64070861d045f884834eba7fac0ab75eeb081,efficacy,SLC25A31,hydrochlorothiazide,rs201279313
+012660e069a2fdea76e6d1d3660cec6e13b26c01,efficacy,ABCB1,cyclophosphamide,rs2032582
+2b619054d65d81c4ccc81c6e624b3079cad64351,metabolism/pk,ABCB1,gefitinib,rs2032582
+c63c238468b164e1106e2a06ea4a6de2ce6dba66,efficacy,ABCB1,lamotrigine,rs2032582
+cc400481a37ecc635f29dc3d74d5d837cd112964,efficacy,ABCB1,methotrexate,rs2032582
+0e41115b31c0970926695456609f2b41d79c2797,metabolism/pk,ABCB1,morphine,rs2032582
+0350138e4ec16d3e81b1b583ef8937477a0a8557,efficacy,ABCB1,platinum compounds,rs2032582
+38ecabd9682be3af0e3fb977f25e51126d1e9b40,metabolism/pk,ABCB1,sirolimus,rs2032582
+1bd99b2b1ab19ab15302502e419d3c07203ed05a,dosage,ABCB1,sufentanil,rs2032582
+5c2abe84c0faf781330c12f2d5b27b80eebf7a0b,efficacy,CHRNA5,varenicline,rs2036527
+5fee7b5597386f2eacb9df10a2469e4b811eda43,efficacy,PTGS2,cetuximab,rs20417
+eb71da2be2116d35da8999d8d8b076592afdf9b0,efficacy,CARD8,etanercept,rs2043211
+af43f2a0bcdedc47f3fa998b58bf2dbcdedee34f,efficacy,KIF6,rosuvastatin,rs20455
+296a31d169cc1ef336381ef2aa4e0ddbe44a3fde,efficacy,TNFRSF10A,etanercept,rs20575
+2d641fb620ab0c230f49c1966ed99f9a6ef872b9,efficacy,ADA,methotrexate,rs2057638
+193bacfc5129ed432c8cdbf58b60ef355520b009,efficacy,IL6,duloxetine,rs2066992
+978871fb8620cdfe33050b40c151a9cf48adeae6,efficacy,BARD1,carboplatin,rs2070096
+7aad0d9b013ed816af25753ef0f56518093acdbd,efficacy,NRP1,ranibizumab,rs2070296
+ab783e1774936512375ad7d6adf9a29e9840e95e,metabolism/pk,HNF4A,lamotrigine,rs2071197
+72a74b078c3d250752a19d8159b7091dd965a3a8,metabolism/pk,HNF4A,oxcarbazepine,rs2071197
+939bc3e48cfb8b6b2a832d5ba584fa973eb33dd9,efficacy,KDR,cisplatin,rs2071559
+5a0f17d83c6a674a9c1f69b292775fe001f15889,efficacy,KDR,ranibizumab,rs2071559
+d0efc2a8f6e5a4c1b7aba82acba5549b2a064afa,efficacy,CHRNB2,varenicline,rs2072660
+d7e01b6b1e543463f2c050a8486fe44126b44db0,efficacy,CHRNB2,varenicline,rs2072661
+ff9f6319aa916fe9779086a88e9f024ae2a2d762,efficacy,CDA,capecitabine,rs2072671
+8fb0343e85ed2c75ff3876527fb89717284fb9b0,efficacy,CDA,cisplatin,rs2072671
+1059d64825c106cee9e5dcadd42b6934c3255431,efficacy,RASSF1,cetuximab,rs2073498
+9906eb431eb9d65f2c768991358476cff539cc8f,metabolism/pk,ABCC1,methotrexate,rs2074087
+138e578824c634938da1ac60d76cf7dd8af5b1e0,efficacy,EGF,cetuximab,rs2074390
+cc454779d1649611d297d35afcef81e15c0fc137,"dosage, efficacy",COMT,morphine,rs2075507
+e75644e08de94db9b92d15ef25397117a3c7004e,metabolism/pk,OPRM1,cotinine,rs2075572
+829c714f79511f663128607839097d53b5061beb,"dosage, efficacy",OPRM1,morphine,rs2075572
+8106dbd66b90e5d8d333335434848e67b7604eec,efficacy,XRCC4,platinum compounds,rs2075685
+d63c593544187579070fa0ac7e81f6e91c9fc9e3,efficacy,ERCC5,platinum compounds,rs2094258
+21ed7986884d2213e0433e309664c1ffb1197599,efficacy,IL2RA,etanercept,rs2104286
+79d4b742fe1b4c9752760defe51175133d0d745a,efficacy,ACE2,hydrochlorothiazide,rs2106809
+5c892c59fe0d2c997d64b237e871d57975d01b6a,efficacy,CYP4F2,aspirin,rs2108622
+def263a56ead35f7d5b64b11fe6348998971df7d,efficacy,ANO2,ranibizumab,rs2110166
+aa550ecb99f8b7720faa6813c94b2fbb2e84b830,efficacy,AREG,cetuximab,rs2132065
+2b6e515c4cf1aeb98f1c2b843ff37a5d96f545ad,efficacy,CHAT,galantamine,rs2177370
+fda3e4ec35f135422216b4c55dac95f6364f782a,efficacy,ABCG2,rosuvastatin,rs2199936
+4cb61ff646333f0da0660391729cb6f5a1186ea3,efficacy,CASP7,platinum compounds,rs2227310
+b6bf143996997a31bb47f85c2948d664670aaf91,efficacy,EGFR,cetuximab,rs2227983
+9f5e9f8318e4f3d833922cdf21a0dba2f50e9508,efficacy,XPC,platinum compounds,rs2228001
+337bb6562cf1696018c2bb08cb42f501550e53f7,efficacy,IL6R,etanercept,rs2228145
+cee09f615096f2667961c885aaac02514b23129c,efficacy,ERBB3,carboplatin,rs2229046
+193a682fa212009145e21614d0630bdbc17b9c3f,efficacy,ABCB1,cyclophosphamide,rs2229109
+b1598342e927bb056df9418f880549df7db44fb2,efficacy,ABCB1,methotrexate,rs2229109
+9648548a604e1a9ba27fccba8b8d4dbf548bdce9,dosage,ABCB1,morphine,rs2229109
+165a57c400c1e0c9c26cd1ad81e9c73579146c7d,efficacy,BARD1,carboplatin,rs2229571
+c7ce7f93f2376423934700c5e2013381bc643c0d,efficacy,NRP1,ranibizumab,rs2229935
+58121730fc765882be7619ce63494ee9661e19a3,efficacy,C3,ranibizumab,rs2230199
+ae641451b8334deec6771ff62c611dbfe4b7bfce,metabolism/pk,ABCC1,methotrexate,rs2230671
+5509f4463199b5694504d45e369632f3fa29fbb2,efficacy,ABCA1,rosuvastatin,rs2230806
+a6f389db76a31530e410e2892bc67c95363754a5,metabolism/pk,ABCG2,lamotrigine,rs2231137
+bc2d9be3bab9ba60610a150bb00d09a8ccbadd31,metabolism/pk,ABCG2,methotrexate,rs2231137
+1d749693078a279acdb4de293a405d59c9dd92aa,efficacy,ABCG2,gefitinib,rs2231142
+7da49e5cf9f1f4ffaad59b2a71ca53e493ab6391,metabolism/pk,ABCG2,lamotrigine,rs2231142
+452232b5df31231531d323ddaa709f8d2244a0ac,metabolism/pk,ABCG2,methotrexate,rs2231142
+425df53cceb79947104b42c81fbf0562eca16d81,metabolism/pk,ABCG2,rosuvastatin,rs2231142
+e909039bc4ea5d427e811bbbeaef6faa4ac1f0af,efficacy,PSORS1C1,etanercept,rs2233945
+6e50af3814704fd98ea76340b1936be5cbffbfc0,efficacy,TNFRSF1A,etanercept,rs2234649
+9b5c782963c14de884cc4149d9d044ee07cd47e9,"dosage, efficacy",ESR1,morphine,rs2234693
+39f8bf20050a4f9fa1272bf71f1a308431016e27,efficacy,FAS,platinum compounds,rs2234767
+a5290b5507988608d46234b6c28d3fbe50074baa,metabolism/pk,ABCB1,methotrexate,rs2235035
+8fadab7e6e79064eec25ccb1404dc21196eb60e5,metabolism/pk,ABCB1,methotrexate,rs2235048
+7ed10d8a127f64df1729b1dd028023a0ea4ecdd9,efficacy,CHRNA4,varenicline,rs2236196
+75d9a6da3db578005cb719835cae729fce41682e,efficacy,MTHFD1,cisplatin,rs2236225
+13b96221293bab4dae6c0f53fad657dcae48162c,efficacy,MTHFD1,methotrexate,rs2236225
+098189a54d1531f201e8f13dc05e77ee61bcfd12,efficacy,ADORA2A,methotrexate,rs2236624
+f10329dc32d410e4ac33e517d82954ecc23065fa,efficacy,CYP19A1,capecitabine,rs2236722
+54d24e3782396a909608989c0fd40165da667cb7,efficacy,INHBA,ranibizumab,rs2237435
+7676c95da6b6f147f9aeb64e56eb1e7eb469ba74,efficacy,ABCC1,methotrexate,rs2238476
+61c3cd8c09f653252172212b242f2bcfae27043b,"dosage, efficacy",COMT,morphine,rs2239393
+9546efcd3f7b278834eae6acc1971fb9212bf73b,metabolism/pk,CYP3A4,gefitinib,rs2242480
+a9dd651b27997ad2cde8f115c28ee40a4600378a,efficacy,CYP3A4,sufentanil,rs2242480
+64db91c2d096ce48bc1a3ef1612edcdcbd203ecb,efficacy,GP1BA,aspirin,rs2243093
+9a207add8e54c0177aab1a7514a68f6415e545a0,efficacy,TYMS,methotrexate,rs2244500
+bf8f07d1c1cc4b190300787d990bf128f9756273,efficacy,NRP1,ranibizumab,rs2247383
+755b0353c9cd58c9954e36c2ac3b773ec7af71ef,efficacy,HMGB1,platinum compounds,rs2249825
+5b5d820efd021da93a0a70e8fe147427a594dc9c,metabolism/pk,FMO3,cotinine,rs2266782
+3435e54401fbfd77762c42ccc8815d6a73884661,efficacy,XBP1,platinum compounds,rs2269577
+bf6f7f750a0391a42d4e95421d621b2c661312e1,efficacy,DOT1L,hydrochlorothiazide,rs2269879
+3a4d9f98ab2a257bbb9a783d4e118d2daefd04ce,efficacy,ABCC2,cisplatin,rs2273697
+b85c35b05f5f3b6f597964d7c9a1e0c1c38cecd2,metabolism/pk,ABCC2,lamotrigine,rs2273697
+b1ce49a6970d025fb055e0fd26b428dd95c2223b,efficacy,ABCC2,methotrexate,rs2273697
+f406d3bf172f56dfa84f86859899212d30794f62,efficacy,ABCC2,oxcarbazepine,rs2273697
+4b2604ba0b14946226054762b4d9b22abd90f2f0,metabolism/pk,ABCC4,methotrexate,rs2274407
+3be24342d2f508b0d797cab20f505784a89efc47,efficacy,ERCC4,platinum compounds,rs2276464
+55d9b0466e881cf3f668ee9e7632a12aed4071b1,efficacy,ERCC4,platinum compounds,rs2276466
+a9f266cdc8aaa0bc2df8ed861f3cd6fe478e3c38,efficacy,CYP2B6,cyclophosphamide,rs2279343
+c3fd4547f5ef724d1120786ea7d681c00d2cc895,efficacy,CYP2B6,varenicline,rs2279343
+ea04e68e770f1bfb54dcf6f2a76e9513e3afac8e,metabolism/pk,SLC22A1,lamotrigine,rs2282143
+5d9302fb31f18961cd5442a1fab907d986787640,efficacy,RRM1,cisplatin,rs2284449
+c2b607e38bcfd807ba17805e6b45a330fb7cd57c,efficacy,RNF8,carboplatin,rs2284922
+84be386ef6a5892580376f4cb7e17538395d6b92,metabolism/pk,ABCB11,rosuvastatin,rs2287622
+228e766f6d2065522e30ccc28e47db63e46b4fe5,efficacy,DLG5,capecitabine,rs2289310
+71e1a2891973cc58a60163048d6daf99336a3bab,metabolism/pk,SLC28A1,capecitabine,rs2290272
+c670778fc831c486e2395a82fe77d53f8c6c7c1a,efficacy,UMPS,capecitabine,rs2291078
+26a2625cd538db44a15befaa627bbc8d036c8bbd,efficacy,AHRR,methotrexate,rs2292596
+57e83bb46cd451cf22c917062b4f4e6284f69528,efficacy,DDRGK1,methotrexate,rs2295553
+b04535f22b3213ec06145c586569a9aa33408b68,efficacy,ERCC5,platinum compounds,rs2296147
+0694689693fcef0c14d8ad9b020aaa623f81de6d,efficacy,DPYD,capecitabine,rs2297595
+d8c9dc0c492d7018633e10e4f940919a2cfa8266,toxicity,ADORA3,methotrexate,rs2298191
+aaa2420c02bb8f9923ddefd8473db1ddbc40f5ef,efficacy,ADORA2A,methotrexate,rs2298383
+c98200a787da7dbd26ada5f094221e23b6df42a6,efficacy,SCN1A,lamotrigine,rs2298771
+5efc0c72263d177d3118b5d48d10b90fc1007e6c,efficacy,SCN1A,oxcarbazepine,rs2298771
+6395fe5a8397cea2733f3f5ce4cd86c0015554fa,efficacy,ERCC1,cisplatin,rs2298881
+fa7eac9491ce5d01d2b16a6e8b58d2460f1d24e9,efficacy,ERCC1,platinum compounds,rs2298881
+f4c6af8ea9fcd4505d41a5d3f02f8b6d529de3df,efficacy,KLRD1,etanercept,rs2302489
+ec5fee3d50fa6c6cc9db0539139ba70bcbde0d1e,efficacy,KLRD1,methotrexate,rs2302489
+d2af1f057895dc05c643e23698c136c2a1cede55,efficacy,NCAM1,duloxetine,rs2303377
+0d3fbc2c94cb688851ca671ecbe50caea69dc3e2,efficacy,SCN2A,oxcarbazepine,rs2304016
+88dafab55b99bbb70dcb9b2f812456972caafe07,efficacy,KDR,cisplatin,rs2305948
+ee4cc7c302e18cedfa415981022cb0813c79ca80,dosage,SLCO2B1,rosuvastatin,rs2306168
+99257f1d2ba556c82b600b719598df4b3daf5226,efficacy,SLCO1B1,capecitabine,rs2306283
+8f50266d3d18bb5edbcc45227c41e8cb0b581f26,efficacy,SLCO1B1,leucovorin,rs2306283
+d051bdd0d00cbdb8974b19b1cfbee7446f624d24,metabolism/pk,SLCO1B1,methotrexate,rs2306283
+1f358fc93752b7be8f10b962ff997b698d5926df,metabolism/pk,SLCO1B1,rosuvastatin,rs2306283
+1a0b803ef4a13a8c6ceac41024001763919bbb53,efficacy,RRM1,cisplatin,rs232043
+d2cf75fe26ca8b69b86093efac21faf124c45703,efficacy,ERCC1,cisplatin,rs2336219
+dcb45e89b310fd208a48e9414c2a05e998f7e694,efficacy,ATIC,methotrexate,rs2372536
+6a89b796e9cc756c90cad54471491ca330e7cf38,efficacy,ERCC2,platinum compounds,rs238406
+b12cbe188fd22b8e6dff5f6c6953490ba49ad482,efficacy,REV3L,etanercept,rs240993
+5a75335cd0120a7ce211a03e27f9be64f4a8f87a,dosage,PACSIN2,methotrexate,rs2413739
+4a757b29e9e3855e11f6ed94a942944eb5ac3ade,efficacy,FHIT,ranibizumab,rs241692
+a7cea5e09bb229ca09f4cf5b6a224f57573af9a4,metabolism/pk,SLCO1B1,methotrexate,rs2417955
+8a10bf9e8efc5199504059d1c7872587b545f37b,efficacy,CRHR1,ranibizumab,rs242939
+022f3fe5c1b762c2f8972eab5f9a0cbdd47a6c10,efficacy,PTTG1,etanercept,rs2431697
+2a7f7507414492aba42dd18de76fbed2c1237141,efficacy,ADA,methotrexate,rs244076
+4fa57b7dc4172259b8dc68aff4915307a22c3394,efficacy,RARS1,cisplatin,rs244898
+54a62d3ee240cf171a440819f26a4b714adf8a0e,metabolism/pk,NR1I2,lamotrigine,rs2461817
+b323921477a46ebb39d5a8cbae155f9d002c2a92,other,ABCC1,cyclophosphamide,rs246221
+df0629ff3212e62a2d9e4b43b8a1e8dacf37b05e,efficacy,ABCC1,methotrexate,rs246240
+fed34269ea4ad2855425458d9cfbc41c33c878e0,efficacy,CHRNA2,varenicline,rs2472553
+e4e939ac9b7c34be6bd37d9237c112e1ec312c10,metabolism/pk,NR1I2,rosuvastatin,rs2472677
+ce217b00ffd401e45c59a5ea641044bfca407bed,efficacy,PTPN22,etanercept,rs2476601
+616ce47db1e61ba0c6f32d256c3cf0ee6ce68411,efficacy,AKT1,carboplatin,rs2494750
+38a62a86a159adc8f2661bcc11e96fc7ec436f1c,efficacy,AKT1,cisplatin,rs2494750
+fc85e19205e530c3ad96979c56f052984a90e662,efficacy,AKT1,carboplatin,rs2494752
+52fe795d09ca748836c7000acb914dfbb99fca4e,efficacy,AKT1,cisplatin,rs2494752
+e50fd4f29fac87d5c0af45b95c7370d79dd15556,efficacy,AKT1,carboplatin,rs2498786
+2df4819a4838ef41c68c13547d582400c42ad459,efficacy,AKT1,cisplatin,rs2498786
+47322b412c8edcd289c95fd42bd6f5d15c7ea77f,efficacy,IL12B,etanercept,rs2546890
+aff8248e6512f53963f5591f6d22976038e129ff,efficacy,XRCC1,carboplatin,rs25487
+5bb8bbdaa6e9e6876911253f3030c8155d19ca37,efficacy,XRCC1,cisplatin,rs25487
+0343703267716c5b5c8b6d0fc28ca6ff7371148b,efficacy,XRCC1,leucovorin,rs25487
+d71c5f6f5d2a79f16b075bb1fbbc9c6b8daf5158,efficacy,XRCC1,platinum compounds,rs25487
+db90eae5408b88c5d0ea9c12686f51781fb61d65,efficacy,SLC6A4,duloxetine,rs25531
+3c7dacb7989020d20fc539bd2dd9e7e23d560f34,efficacy,VEGFA,cisplatin,rs25648
+48851d3536d3a4f49e7d038c8bd901e32ba37eee,efficacy,ENOSF1,capecitabine,rs2612091
+3e4f24a94b7a9bf1e4c84ac6d3134d8a6ed34eee,efficacy,ENOSF1,cisplatin,rs2612091
+824309c9da8c8d0222a62d171d37c90da0144ec2,efficacy,ALDH1A2,hydrochlorothiazide,rs261316
+0f340775734a5e917afb6445d376cdd8c378b558,efficacy,ABCG2,gefitinib,rs2622604
+313703b10c8b6ca1703464fe64e060d4a725d1ee,metabolism/pk,ABCG2,methotrexate,rs2622604
+c6b21f5847cd9a59576db1b8891200ba9f47b3bc,metabolism/pk,ABCG2,methotrexate,rs2622621
+01741a08bd67cf887ca1d9b816aa98f393e98af3,metabolism/pk,ABCG2,lamotrigine,rs2622628
+9fcd8983b691184246db12fe4099169f8ff38e64,efficacy,MSH3,platinum compounds,rs26279
+0ea4082b60ee3aa8f0a24dfb36e26d3ea7f5ba28,efficacy,CFTR,ivacaftor,rs267606723
+ac65be61270ff2f68ecb1da52e9ff5c3870a66cb,efficacy,CYP3A4,lamotrigine,rs2687116
+f1fdbe002bfb987ee6317952bbb964304d9fdaea,metabolism/pk,ABCG2,methotrexate,rs2725252
+b529b95eb688648ffae98c41e48b51dab7bb9c19,efficacy,WRN,platinum compounds,rs2725335
+04be0b88d9a33d2a5896839c220912a146e7401c,efficacy,KLRC1,etanercept,rs2734414
+79462d6378b41228700a596abc8942d1932447eb,efficacy,KLRC1,methotrexate,rs2734414
+082129b05ec1c8537dac5d048e08ae5932bf0bcc,efficacy,KLRC1,etanercept,rs2734440
+fc36ea2c295a34a70cdde05447f4349a25236f28,efficacy,KLRC1,methotrexate,rs2734440
+65f7f0f3024d0798d2119903f3aaa2e9982eb7f0,efficacy,BLK,etanercept,rs2736340
+3b37f23ef27ec3c30b2c43d788ff8fe98e2dd0ad,efficacy,CYP3A4,cyclophosphamide,rs2740574
+24c0b0e201a3d73f34c359664a846f43d3a66119,efficacy,CYP3A4,lamotrigine,rs2740574
+bcab43ba22a759754f596bd57d0e3444a240cde7,"dosage, metabolism/pk",CYP3A4,sirolimus,rs2740574
+af4162a0032920849bda7075f05082a95db726d3,efficacy,UGT1A9,oxcarbazepine,rs2741049
+0a9ce425011e6532c26e145a8e3c274f2dab13a9,efficacy,ERAP1,etanercept,rs27524
+901e04fedf49a82dfb40d544a06002fb2ddb65b2,efficacy,CACNA1H,lamotrigine,rs2753325
+1014dd5828767ac7a3a67c44900280bfdeb59e14,efficacy,CACNA1H,lamotrigine,rs2753326
+7e25cd502a670d1561a3bf3208a971c550067380,metabolism/pk,ABCC2,methotrexate,rs2756109
+87b4d7e0b611c206974a77433702cc915851529f,efficacy,CYP24A1,cisplatin,rs2762939
+6a5239ae475c529a4356bf0969450a3dbd6e5f23,efficacy,PEAR1,aspirin,rs2768759
+f8517631a4fb5466ec38a4a10a8ecab1f197487b,toxicity,ABCC2,methotrexate,rs2804402
+1425c23c391c7c47ceb8d3058e82afa98f642845,efficacy,NRP1,ranibizumab,rs2804495
+6250297c21f7fc5d4ebc1d7ae1d0dc740cb376ce,efficacy,CCL21,etanercept,rs2812378
+a9ba84e3876c1fca6d4580917032dfd84dc82aee,efficacy,NFKB1,etanercept,rs28362491
+611862bc446e2db2d57156ccaa62df0fd338c10b,dosage,NFKB1,sufentanil,rs28362491
+c0649c66da257f3398f8984fea24b924960ac403,efficacy,AQP1,cisplatin,rs28362731
+008be45338815d62baa12ed47844f8e5c75802bc,efficacy,ABCC1,methotrexate,rs28364006
+16143d16479a48df8f6691ef0265d0297e354004,metabolism/pk,UGT2B7,carvedilol,rs28365063
+76d0273d9ec6cc3dc82ef71a691c71f24849d7ce,metabolism/pk,UGT2B7,lamotrigine,rs28365063
+cdbf7a69d9675cda8c348e97739ab1bcbc51c13e,metabolism/pk,UGT2B7,morphine,rs28365063
+2479e250d60a53d18ba3e96a4788510b18262d01,metabolism/pk,UGT2B7,morphine,rs28375964
+09ae6191aff97f98af072daa1f8f6b41fb0785d2,metabolism/pk,NFIB,dextromethorphan,rs28379954
+49593336c01471a705150f8720f753cf4d299c12,efficacy,SLC19A1,methotrexate,rs2838956
+73a94224ba3b8e3d661561ecd8eb17088770cb93,metabolism/pk,SLC19A1,methotrexate,rs2838958
+c8625db224b6380eff0e034acacd1848ba2c2434,efficacy,H19,platinum compounds,rs2839698
+7570188f9d9d609923ff52df9ebbd9d938d37fb7,efficacy,CYP2A6,varenicline,rs28399433
+7353d858932aec53ee433d51dc0e6cf42c03fc75,metabolism/pk,CYP2C19,mephenytoin,rs28399504
+1761398b899199b1562bd4f9327f1b8b6a890930,efficacy,TYMS,methotrexate,rs2847153
+843266acabb7dd80d7cf72bf844884df6be4827c,efficacy,TYMS,methotrexate,rs2853539
+a9dc8d95de6a50be6825cddab3772a57d354772f,efficacy,TYMS,capecitabine,rs2853542
+e4a230cad0de75c5a43a73250ca271c3223da3d3,efficacy,TYMS,methotrexate,rs2853542
+c101a10d2b2cd36c8a1abf47366311f96d2f622f,metabolism/pk,CYP2C18,lansoprazole,rs2860840
+7835614601d56b3c60058760e1ede8f3bcdef9b2,metabolism/pk,SLCO1B1,methotrexate,rs2900476
+6ad250c652026d4e4ed46d147cbee398a4c0ce53,efficacy,NEDD4L,hydrochlorothiazide,rs292449
+1e37585defd35519820858ba45cd39333c4f4df0,efficacy,OGG1,platinum compounds,rs293795
+a38fe2b8523276c91cfa4a94fca707e7154801a6,metabolism/pk,UGT2B10,cotinine,rs2942857
+28c7330abb49e6cb2cbcd0309c945f7d42f1a8bf,dosage,METTL21A,morphine,rs2952768
+8e0b3cf6ec5c9467870c5843c7bc7172aab63b74,efficacy,VEGFA,ranibizumab,rs3025000
+1a3019b5050c450344cad7dfc86c0ae514b1c370,efficacy,VEGFA,cyclophosphamide,rs3025030
+12c642e0c91c39049901fb1b5fa28fe0b0e6da7d,efficacy,VEGFA,cyclophosphamide,rs3025033
+a70b5502e4f6aa36242dc776c581eecf42ac1fd0,efficacy,VEGFA,capecitabine,rs3025039
+ba404a1059e72d342f3fdbe5cf453d7b0eb4b281,efficacy,VEGFA,cetuximab,rs3025039
+8c787e185478dbb59a5e19062b946c725841cc40,efficacy,VEGFA,cisplatin,rs3025039
+78ad2c8f6cbc320b59f6995a1e1bfab5db33dc1f,efficacy,VEGFA,cyclophosphamide,rs3025039
+52a3f0f2e0ea1f701693b913587d60c78e726b94,efficacy,VEGFA,leucovorin,rs3025039
+7492cd23d78e2477c1700c47d71868f914096528,efficacy,VEGFA,ranibizumab,rs3025039
+ccaf46ab3e55fc40b114964d0d5b94a1b6c764e7,efficacy,FLT4,cisplatin,rs307805
+edf3640f6a35118b9a23d78ac78d61210518c636,efficacy,FLT4,cisplatin,rs307822
+387b78f242886d7f8574601993e3890cb6bda927,efficacy,CTLA4,etanercept,rs3087243
+ce69b7cfe16548aeca448da6a4fcd25473dac142,efficacy,REV1,cisplatin,rs3087386
+fac912752eac0c3fdf06e61644696deae37d1ff3,efficacy,REV1,cisplatin,rs3087399
+cf61ab443f858c11b7375f3e53b0df16bcabc863,efficacy,REV1,cisplatin,rs3087403
+72a6f301109ff2758e80174cebfc4b84b2e478eb,metabolism/pk,ABCG2,methotrexate,rs3114018
+cea332a455c45d5c6faf5d184f7075cc9c9d59b4,metabolism/pk,ABCG2,lamotrigine,rs3114020
+e1a59e797eb015b8845c0e279d8dd45405027f66,efficacy,FCN2,duloxetine,rs3124955
+3103f708342800df2a5951861ec662210d158788,efficacy,FCN2,duloxetine,rs3128624
+ee0c14fe71ded2457c3aedd5ecb81b223dde4013,efficacy,SH2B3,hydrochlorothiazide,rs3184504
+5fc579dafe08a38922644aa8d18d2096ef034ba0,efficacy,REV3L,cisplatin,rs3204953
+d08ce3405bcf0870924a0e5d8de4039c8945deee,efficacy,CYP2B6,cyclophosphamide,rs3211371
+0a6ec29ef296e47d620abe2cb6c013f645d85c06,metabolism/pk,HNF4A,lamotrigine,rs3212183
+dddc1766e29b7467ae4ee6f13dd7573d9dc9d0bf,metabolism/pk,HNF4A,rosuvastatin,rs3212207
+623179d24f87403666b983cd8191266b58a438af,other,IL12B,methotrexate,rs3212227
+15972ae73ec8a9a7d93c2b399a589b1119ece77f,efficacy,ERCC1,leucovorin,rs3212948
+1f673e2d47a32aa34425f04eda11899c39de6071,efficacy,ERCC1,cisplatin,rs3212961
+4b0a870f875dfaec038ca934fbe7ce2bfabace81,efficacy,ERCC1,cisplatin,rs3212964
+f6c240f87e78d34a936759754f86fb85c1a0a64f,efficacy,ERCC1,cisplatin,rs3212980
+97e88c3793dd3ab2c9e32ecc2a5f9489cf89fdc8,efficacy,ERCC1,capecitabine,rs3212986
+c0240413c4cc4e2bc0e543ac8594c2b8ecf59218,efficacy,ERCC1,cisplatin,rs3212986
+0df4deaa47f2ab2e60ca4b4db3db69bcf2202cc4,efficacy,ERCC1,platinum compounds,rs3212986
+c7c9619ee2fb0db0f54d209441d4be4820b2fe05,efficacy,IL12B,etanercept,rs3213094
+dd033e643f38fe895212456c352882dbc3d97ec3,efficacy,IL2RB,etanercept,rs3218253
+75d9555d8fb7122a231265a1e75c11a5ba032652,efficacy,REV3L,capecitabine,rs3218592
+9d215f65c2785089db18be53d49dcca432e07de4,efficacy,YBX1,ranibizumab,rs323719
+1f33a111159e56885071dcdd2f72cd8480d5be94,efficacy,YBX1,ranibizumab,rs323720
+d604f53976c1b1f51102672d3570eebff5d59f4e,efficacy,DRD3,duloxetine,rs324023
+2e3c2650ff38e917c053e67e324eee92812fe0aa,efficacy,DRD3,duloxetine,rs324026
+879e53ffabc602c1ccccb3782514854129228c03,efficacy,RALBP1,leucovorin,rs329007
+d59fa2ab274a6dc18fbf91936a176d4f41cdc49c,toxicity,ADORA3,methotrexate,rs3393
+3bdf95a571a76565f982667d209087a37396572b,toxicity,ADORA3,methotrexate,rs3394
+50f08f7260f49ea586403b124c62f09f4ba66b7e,efficacy,TRAF3IP2,etanercept,rs33980500
+700c554e76886912478c631d8642aa9fc2c64675,metabolism/pk,SLC22A1,hydrochlorothiazide,rs34059508
+7c95652ca13c5fcb1923ea3e808a15f2aa9b910d,metabolism/pk,SLC22A1,morphine,rs34059508
+938564e67e0b9ef3ea4b1ad739958446e73634b0,metabolism/pk,SLC22A1,morphine,rs34130495
+951a2bc721c082144cdc37e5d79d291b58a42f4e,metabolism/pk,SLCO1B1,rosuvastatin,rs34671512
+14e72f698557df80f1160353744975d92e20b904,efficacy,AKT2,carboplatin,rs34716810
+cd86819f336280084ea30b53fb97ad4af83fd878,efficacy,AKT2,cisplatin,rs34716810
+6832bcdc1b954a15c6b91a1efcc4552cc0db0c0c,efficacy,TLR9,etanercept,rs352139
+c1d3547f970e37692a1faf64647fcc8df767ef67,toxicity,ADORA3,methotrexate,rs35511654
+3fbfbbd1ba4ef72ca361014e06dfcfdd39f72fa1,efficacy,ABCC1,methotrexate,rs35592
+a7a001412714e4e77522ec76880951794b620daf,efficacy,CYP2D6,rosuvastatin,rs35742686
+c6b55b1425320b1e4037fd331f5d0b220ec318d2,efficacy,TNF,etanercept,rs361525
+988d32e372b8d2b1f94fc4dd7ac50b7cea773210,efficacy,HLA-G,capecitabine,rs371194629
+8d6f55235c043afc57a9f7e2c09843a6b5b19574,efficacy,HLA-G,methotrexate,rs371194629
+83bee823c399f123b68b3f8f0b7033b56df47a98,efficacy,ADA,methotrexate,rs371927
+ccfc17f75638db78ad813dab243aea362152cff4,metabolism/pk,GSK3B,methotrexate,rs3732361
+b5f7fac73bbe9d9136a2bb56f8a605c726d94107,metabolism/pk,EGLN2,cotinine,rs3733829
+159c25218c4f916b1c5749de01617327ed93f8c5,efficacy,LRP5,ranibizumab,rs3736228
+633c28f4c4d60fde81cfcb4cfeec7ee6a412631c,efficacy,ERCC3,platinum compounds,rs3738948
+b83b030b3e9bec0e715f59db2a29530b7bc3d987,metabolism/pk,ABCC2,methotrexate,rs3740063
+b3d6699684430c10d5c084155fb05593fa2762e0,metabolism/pk,ABCC2,methotrexate,rs3740065
+364dfd24ed83b6197014472e3f82ac916754a53e,metabolism/pk,ABCC2,methotrexate,rs3740066
+f9e974cf73e9c321b88e53548fd8639b32e026ac,efficacy,ABCC2,oxcarbazepine,rs3740066
+3f751fb9ac0df8b19eba1b33d851a55c730d2cb3,metabolism/pk,ABCC2,rosuvastatin,rs3740066
+25d5d2855589e53eb133050a1f467a0e1199b7fa,metabolism/pk,ABCC2,methotrexate,rs3740074
+a717cef32aef0cc91066f111b965e18e3a5f9425,efficacy,EIF3A,carboplatin,rs3740556
+98a15a24c454af0c9de4f2760f98af1100bfc3bd,efficacy,EIF3A,cisplatin,rs3740556
+301025bc4a42a3a0b7598f147c547b5e89d0a749,efficacy,CYP2B6,cyclophosphamide,rs3745274
+db173403b03d0d839a44423de3ab91d61fe8dc4d,efficacy,CFH,ranibizumab,rs3753394
+6f80d71153258e00270f15f69cb647824769c865,metabolism/pk,GGH,methotrexate,rs3758149
+19c8b57ab11c34dcc09ed7d9a37973233cee45db,efficacy,GPR83,hydrochlorothiazide,rs3758785
+1c33418dbce268ce320c5262dc3dc9b4337af17b,other,FOXP3,methotrexate,rs3761548
+ef9f3468dc5a00c7cc35a530e7e21f4e03651a5a,efficacy,TRAF1,etanercept,rs3761847
+390fb5adcecda3457b507ff917141a8e8b7ec906,efficacy,SLC16A7,methotrexate,rs3763980
+ebe0cee98ff3de7f043f14e1dcc7bbda23efd321,dosage,ABCC4,methotrexate,rs3765534
+572a942537e1f031e6a4eec98c0ac0a63c5288fe,efficacy,EPAS1,cyclophosphamide,rs3768728
+cd28f18d1f1fdcf36c953a43978401b12fdbcf77,efficacy,UMPS,capecitabine,rs3772809
+98111ce13b99c3dab907e88897ed22de758b863c,efficacy,UMPS,capecitabine,rs3772810
+c6702dc288afbb6cae9c8c02704408a4a1fbdae8,dosage,NFKB1,sufentanil,rs3774932
+ae0d0a59da7498219dadf79b4f2509ba48fa8fbe,metabolism/pk,OPRM1,cotinine,rs3778152
+5c1b9f5d5e6cdf1c359ece063edf03eb88776d99,metabolism/pk,ABCC1,methotrexate,rs3784862
+fb7556ece33faafb66b38804da1ec49407f3ff07,efficacy,ABCC1,methotrexate,rs3784864
+fd83c00465ff2e6de6d6cbf3fcf42f457aa7c3c4,efficacy,TXNDC11,hydrochlorothiazide,rs3784921
+bc6a5109227425a1aefafecf00186a02991ebfe9,efficacy,NFATC2,etanercept,rs3787186
+4182dd4723ad8a9608a1dd75cb1e9e03e7d34d61,efficacy,CYP24A1,cisplatin,rs3787554
+79cab14cabe5e0e49338082c3b6aedcff12a2ae5,metabolism/pk,SLC19A1,methotrexate,rs3788200
+595227bace998c4860527941c2474354114f929b,metabolism/pk,ABCB1,methotrexate,rs3789243
+448710d68482cb12bbb582894fa6f8ef0a82884b,efficacy,CHAT,galantamine,rs3793790
+86b06f37d6bad97fa4347fb37b998cb3b09b30fb,efficacy,CHAT,galantamine,rs3793791
+d980149e729695a0283bb964618aad83174b92ed,efficacy,CHAT,galantamine,rs3793797
+42e06737d532aeb7eafbfc4816408ad2c0a74b9e,efficacy,CHAT,galantamine,rs3793798
+e979655ff7be55f64eae84cc405361737cde7701,efficacy,CHAT,galantamine,rs3793800
+207fc05e5838f22d85b78c932adca1edaea43e50,efficacy,CHAT,galantamine,rs3793801
+8338d4534216700fc2019c73731f6a496c2f2f4d,efficacy,SLCO1C1,etanercept,rs3794271
+9c88e8a5b0f40825cdec3ee042e9b3866cce1d8c,metabolism/pk,OPRM1,cotinine,rs3798676
+3ba22098cf0dbf094bc3b772318dc9c749fc341e,"dosage, efficacy",TLR2,morphine,rs3804100
+a869ca3ba22479faced13bf3918ed16ec0e094cb,efficacy,MAPK14,ranibizumab,rs3804454
+263e6d1e3656e8b0a0cf46ec44732d629c15d323,efficacy,MIR335,cisplatin,rs3807348
+8fa81084530bb9678fc51d658be0998416a928a7,efficacy,HOTTIP,platinum compounds,rs3807598
+b3f47c971c4eaa21695083055778191b8d99f8c2,efficacy,ERCC2,platinum compounds,rs3810366
+0cd1bab1f387f35352f4a33b4243c7ab8588dd12,efficacy,CHAT,galantamine,rs3810950
+882c7ee5026ad9fbd55aaf7bd2abfa4352c8e7c2,efficacy,WWTR1,cetuximab,rs3811715
+4d46b2bec56df9b695d2ba86ede85881b332b318,efficacy,SCN1A,oxcarbazepine,rs3812718
+faa2c189f455094adcc12308fc8a0c6a3f67d618,metabolism/pk,NR1I2,lamotrigine,rs3814055
+bdcb60a90a8f4bc2b9e7820c213eeae2550e4bc7,metabolism/pk,NR1I2,methotrexate,rs3814055
+1048d704a9b15c742ecf6c60253a3e14368fe0a8,efficacy,RRM1,cisplatin,rs3817657
+ff1a52c0d34fcd61e2b8b7d8c6ba9eb6aca00821,efficacy,UGT1A9,cisplatin,rs3832043
+a588d998fcbf5e383965fdce313715e10f61c873,efficacy,INS-IGF2,platinum compounds,rs3842761
+3854e239b57e094fbcea596008fcd27e89d85ae2,efficacy,PTGS1,aspirin,rs3842787
+79e6148fd2b7387905c9017c01d1f694b8308f82,efficacy,MIEF2,duloxetine,rs3889402
+66f7b39f18b9700a250c4f82a125c590ff31dfc4,efficacy,CYP2D6,duloxetine,rs3892097
+930e1161555d54960eba5f31433b7d33d4800f5a,efficacy,CYP2D6,lamotrigine,rs3892097
+a8389db33dec55faea2a2ccf8f6d02b23832df6e,efficacy,CYP2D6,rosuvastatin,rs3892097
+11bf0311806fa6a092a734c34b65cf96b2a1d6e3,efficacy,AREG,cetuximab,rs3913032
+3808be3e74ddfab3e188921a1e2ecb65c3fea398,efficacy,SELE,capecitabine,rs3917412
+f1c043d6a452cf2e18adfb06f5858e1149d9ee35,efficacy,SELE,leucovorin,rs3917412
+53de456f50be1d4415c0f359100fad85e0ee9e51,dosage,DPYD,capecitabine,rs3918290
+4e9c459e8385dfb548888a95e345937705d0a969,efficacy,DPYD,cisplatin,rs3918290
+30b087f30da68a7712572dbbe9557cbe3456e20c,efficacy,TAGAP,etanercept,rs394581
+fce52238f15bb0cd833f201093e68157b4050703,other,GSTA1,cyclophosphamide,rs3957356
+82d10bda1539510dd8c34ad4b7cbccddb8937e09,other,GSTA1,cyclophosphamide,rs3957357
+e31c75aada9fe7ebd78aa70d9d47494e9654a1d8,efficacy,FCGR3A,cetuximab,rs396991
+35cc37064f514c616784fea644d995479b5f30b8,efficacy,FCGR3A,etanercept,rs396991
+2408cdaad5784b68b5eb7fa7364c332a9794a885,efficacy,CFTR,ivacaftor,rs397508442
+c66efeb6401c3655344454080ceeee71ce64f932,efficacy,CFTR,ivacaftor,rs397508453
+717d2ada8efc512207a7e0e7b3c296bcfa2e0684,efficacy,CFTR,ivacaftor,rs397508602
+3104dc6d4c4928b8be7f799488c195dd18f212a3,efficacy,CXCL8,cetuximab,rs4073
+0f8dc7e7f9e441680b92c3697a6a9b8ff6ebe1f5,efficacy,CXCL8,cyclophosphamide,rs4073
+893cf23a8fda8dec19547b41a50023420408074b,efficacy,CXCL8,ranibizumab,rs4073
+14b8e3ca4117cefdd763e98519ce806994e92b3f,dosage,CXCL8,sufentanil,rs4073
+39e5752cad16f93715d3955eda3c3e11dec3f28c,efficacy,DHFR,methotrexate,rs408626
+8076b28e9142f5d6f7931e99229cab288fa1c1c4,efficacy,UGT1A1,cisplatin,rs4124874
+241baa0b93409d4e140937fb2b47f6409fb08178,efficacy,LPA,rosuvastatin,rs41267807
+a09793f303b2d6bfce8be148b2ff8d8d3eb8362e,efficacy,CTNNB1,cyclophosphamide,rs4135385
+780181665136a49398a570a24ffe4c56a1899aa2,metabolism/pk,UGT1A1,carvedilol,rs4148323
+e7e77c3ff32e461eb4d2e1d4dc45762a129568fc,efficacy,UGT1A1,cisplatin,rs4148323
+60386ecd064f3b954d369412834809f926cc543d,metabolism/pk,UGT1A1,methotrexate,rs4148324
+60386ecd064f3b954d369412834809f926cc543d,metabolism/pk,UGT1A10,methotrexate,rs4148324
+60386ecd064f3b954d369412834809f926cc543d,metabolism/pk,UGT1A3,methotrexate,rs4148324
+60386ecd064f3b954d369412834809f926cc543d,metabolism/pk,UGT1A4,methotrexate,rs4148324
+60386ecd064f3b954d369412834809f926cc543d,metabolism/pk,UGT1A5,methotrexate,rs4148324
+60386ecd064f3b954d369412834809f926cc543d,metabolism/pk,UGT1A6,methotrexate,rs4148324
+60386ecd064f3b954d369412834809f926cc543d,metabolism/pk,UGT1A7,methotrexate,rs4148324
+60386ecd064f3b954d369412834809f926cc543d,metabolism/pk,UGT1A8,methotrexate,rs4148324
+60386ecd064f3b954d369412834809f926cc543d,metabolism/pk,UGT1A9,methotrexate,rs4148324
+6b0e56e5cd495986566beabb63adcbfdf8c98883,metabolism/pk,UGT1A1,methotrexate,rs4148326
+6b0e56e5cd495986566beabb63adcbfdf8c98883,metabolism/pk,UGT1A10,methotrexate,rs4148326
+6b0e56e5cd495986566beabb63adcbfdf8c98883,metabolism/pk,UGT1A3,methotrexate,rs4148326
+6b0e56e5cd495986566beabb63adcbfdf8c98883,metabolism/pk,UGT1A4,methotrexate,rs4148326
+6b0e56e5cd495986566beabb63adcbfdf8c98883,metabolism/pk,UGT1A5,methotrexate,rs4148326
+6b0e56e5cd495986566beabb63adcbfdf8c98883,metabolism/pk,UGT1A6,methotrexate,rs4148326
+6b0e56e5cd495986566beabb63adcbfdf8c98883,metabolism/pk,UGT1A7,methotrexate,rs4148326
+6b0e56e5cd495986566beabb63adcbfdf8c98883,metabolism/pk,UGT1A8,methotrexate,rs4148326
+6b0e56e5cd495986566beabb63adcbfdf8c98883,metabolism/pk,UGT1A9,methotrexate,rs4148326
+8344104e10e1ec9e0da7c1398fda9587b3c69733,metabolism/pk,UGT1A1,methotrexate,rs4148328
+8344104e10e1ec9e0da7c1398fda9587b3c69733,metabolism/pk,UGT1A10,methotrexate,rs4148328
+8344104e10e1ec9e0da7c1398fda9587b3c69733,metabolism/pk,UGT1A3,methotrexate,rs4148328
+8344104e10e1ec9e0da7c1398fda9587b3c69733,metabolism/pk,UGT1A4,methotrexate,rs4148328
+8344104e10e1ec9e0da7c1398fda9587b3c69733,metabolism/pk,UGT1A5,methotrexate,rs4148328
+8344104e10e1ec9e0da7c1398fda9587b3c69733,metabolism/pk,UGT1A6,methotrexate,rs4148328
+8344104e10e1ec9e0da7c1398fda9587b3c69733,metabolism/pk,UGT1A7,methotrexate,rs4148328
+8344104e10e1ec9e0da7c1398fda9587b3c69733,metabolism/pk,UGT1A8,methotrexate,rs4148328
+8344104e10e1ec9e0da7c1398fda9587b3c69733,metabolism/pk,UGT1A9,methotrexate,rs4148328
+9da2f6bf26acb366f91adfa801a471220c2e1b08,other,ABCC1,cyclophosphamide,rs4148350
+faf276c2685049e1c8b20535850bdd03527386b9,metabolism/pk,ABCC2,methotrexate,rs4148398
+15261dcc9539913ba6cb656dddfe18f72f1976da,metabolism/pk,ABCC3,methotrexate,rs4148416
+7fb8a2859c830a7a9d1d39cb6be3f30bcc1fd10c,efficacy,ABCB1,cyclophosphamide,rs4148737
+0dc0653c9db0527a66b599d33f0aae90fb5e6f86,metabolism/pk,ABCB1,methotrexate,rs4148737
+b8a3811eed822d775a205babc8360d32fd7dfebf,metabolism/pk,SLCO1A2,methotrexate,rs4149009
+afdc0f8ce364023d253569c246781c4c2ac194f2,metabolism/pk,SLCO1B1,methotrexate,rs4149026
+0f28ce0113b7677de2bab4aa8021cdb4f018d411,metabolism/pk,SLCO1B1,methotrexate,rs4149034
+792bbf4d0cf1e0460b18641fef788fec4e5459a7,metabolism/pk,SLCO1B1,methotrexate,rs4149035
+1635a61fc293774a6f3f6513af2a13dbd417864f,efficacy,SLCO1B1,capecitabine,rs4149056
+32d24bf249c5dc331e79f5a87ebad55a401619d8,efficacy,SLCO1B1,leucovorin,rs4149056
+45a7754a4f79c91837dc64e4f9a8d88dc1f4dc18,dosage,SLCO1B1,methotrexate,rs4149056
+32d05395a40ad83599935a855209d22a72cbffe3,metabolism/pk,SLCO1B1,rosuvastatin,rs4149056
+b05ee0c9fe84e188cbe69d240bab1b67a79cefb9,metabolism/pk,SLCO1B1,methotrexate,rs4149057
+f7db9fc444f46e8dfe24dc66f18bfeab2e291671,other,SLCO1B1,methotrexate,rs4149081
+90660fe87cb081ebb3a39c8cd7e75d394d1bf6d8,efficacy,NEDD4L,hydrochlorothiazide,rs4149601
+a92dcff10bbec09017ed7b1ca59d5ce9f6775e47,dosage,IL1RN,sufentanil,rs419598
+ed99a4096dd95b910754f124cab69568ca486b38,efficacy,SCARB1,rosuvastatin,rs4238001
+efc959c5534617b1bd02be35e03beaddb7be4c5d,efficacy,CYP2C19,aspirin,rs4244285
+8bcded9158af6545dfe16268e73b64c8e3d91e06,efficacy,CYP2C19,cyclophosphamide,rs4244285
+6e05ebca4e764c633e436a79cb2a71db95aa66c0,efficacy,IGF2,platinum compounds,rs4244809
+6e05ebca4e764c633e436a79cb2a71db95aa66c0,efficacy,IGF2-AS,platinum compounds,rs4244809
+6e05ebca4e764c633e436a79cb2a71db95aa66c0,efficacy,INS-IGF2,platinum compounds,rs4244809
+8d7a04622c919e3bf4e7a8bfa0f9f4dc85ab5c95,efficacy,FEN1,platinum compounds,rs4246215
+e285c9ae63c6f7232609c0b6b1a7fc2a9b31f3b0,metabolism/pk,PPARA,sirolimus,rs4253728
+fdd6b5f3e9a2ac66a37d7bec6c8289d7f88cb548,efficacy,ZNF385D,duloxetine,rs4261893
+3e21d18dfcadb79e4ce403446b8793427d01327d,efficacy,APOE,galantamine,rs429358
+817d95c834a31cd91910e8686cd34ee78b0fdc60,efficacy,APOE,ranibizumab,rs429358
+9d8dcbc8facb4e95313edbf41c2d41b3f7cdd760,efficacy,SKIC2,ranibizumab,rs429608
+ffbde090c65bc58e29da73b9cd48e3272b53a267,efficacy,HSPA5,platinum compounds,rs430397
+4527c8d8597aa9b8fc42b0773367e0998ad37c37,efficacy,ZNF385D,duloxetine,rs4334661
+376fcbda3c3deb564d64653b125ef6dfa46e67b9,efficacy,CASP7,platinum compounds,rs4353229
+4fee841e735ebc387ad54c1b3522546910b56fdd,efficacy,FBXL17,hydrochlorothiazide,rs4431329
+134a7a59cb5983b129201c99507fa58b01c740b5,efficacy,EGF,cetuximab,rs4444903
+15ec2e781256cad15e74888b6fdb9d18e486e9d6,"dosage, efficacy",UGT2B7,morphine,rs4455491
+90dc0c2769f6b77cf9d24b2553c6c56a0f731758,efficacy,NEIL1,platinum compounds,rs4462560
+c7dbc32cad653a3b0a80b6acafc3d8e73eb37ba5,efficacy,CMPK1,cisplatin,rs4492666
+e0e1f4ad2895d320c67a86f0a50f7d05f07aea95,efficacy,C18ORF56,carboplatin,rs45445694
+e0e1f4ad2895d320c67a86f0a50f7d05f07aea95,efficacy,TYMS,carboplatin,rs45445694
+13d49acdfd30a534b81e94480816dd5dcd254815,toxicity,C18ORF56,cisplatin,rs45445694
+13d49acdfd30a534b81e94480816dd5dcd254815,toxicity,TYMS,cisplatin,rs45445694
+1acdcc03fa94d8ca2585d759cb505a7e5d730d25,toxicity,C18ORF56,cyclophosphamide,rs45445694
+1acdcc03fa94d8ca2585d759cb505a7e5d730d25,toxicity,TYMS,cyclophosphamide,rs45445694
+ac81dc954ad98473adb73098080fac2cb93944f5,efficacy,C18ORF56,methotrexate,rs45445694
+ac81dc954ad98473adb73098080fac2cb93944f5,efficacy,TYMS,methotrexate,rs45445694
+b9f5e5b2dd3902051304c31c8eadc234056793b6,efficacy,TYMS,capecitabine,rs45445694
+6954f6e9ec6c38f45e36ff7e2407bee8886a2e3c,efficacy,TYMS,cisplatin,rs45445694
+5012e106fa0491fdcee7b42b7f29fc2d08dec93f,efficacy,TYMS,leucovorin,rs45445694
+11f19b42bb9820e5e67cea0d5760f2e33a4533ca,efficacy,TYMS,methotrexate,rs45445694
+cd67d813c1546e57de8259e748220d58ed7f15b5,efficacy,EBF1,hydrochlorothiazide,rs4551053
+521214657bd53ac06fd49e1ac8e3e7c120302c1c,efficacy,NLRP3,etanercept,rs4612666
+f253ad6c3864f16eb06152028f96abc2a6e8d620,efficacy,REV3L,cisplatin,rs462779
+d4b88b7b3bc9c88e3c9b5612641bbd67571ab772,"dosage, efficacy",COMT,morphine,rs4633
+882cbdb442fa52a2e8078fdcf1b0ca7b8242463e,efficacy,SKIC3,duloxetine,rs4639250
+d81dc2fec0fda1b6d677a634487908e6df9078d5,metabolism/pk,CYP3A5,sirolimus,rs4646453
+942d252b536e70d3ee9e0ba59ed8923f68516110,efficacy,REV3L,cisplatin,rs465646
+0c0dc1bf8786dbcad443e1877e7291f773f0a4e0,efficacy,ATIC,methotrexate,rs4673990
+b9ed17cfda27ca80d01b42cd245d4d2e143bdf90,efficacy,ATIC,methotrexate,rs4673991
+5ee4121a9d2195ef6e307ab9eab2bf288ce3a881,efficacy,ATIC,methotrexate,rs4673993
+38d6c512daa1389aa6bbd6bf6bc80d5f70f4db14,"dosage, efficacy",COMT,morphine,rs4680
+8549693521b74497496982d48de1fd0d073db420,dosage,COMT,sufentanil,rs4680
+175bdfcf15dde939e098b26f646ffb6bfe07e87e,efficacy,EGF,cetuximab,rs4698803
+8eadff52554db8013ff065560e0f0e4ae34a1a1b,efficacy,PRKCQ,etanercept,rs4750316
+7f8f13921ea70994f042781cd89e09c0328c0359,efficacy,HOTAIR,platinum compounds,rs4759314
+c2e754533ecf6e3b4cd6a421239f2ed0ffaaa5c0,metabolism/pk,NR1H4,rosuvastatin,rs4764980
+d222775e3f27afcf343b359f474eb58b3451cdcb,efficacy,IL16,morphine,rs4778889
+61c69c397579075cb60ba5d7aab222bc2028164e,metabolism/pk,ABCC3,methotrexate,rs4793665
+22c31b032d8b65def4fa83849e52bf5254c9eb35,metabolism/pk,ABCC3,morphine,rs4793665
+06fbff034540b6fc0cb7373e3b1579a6ad61bee4,metabolism/pk,CYP2B6,cyclophosphamide,rs4802101
+1337bb3d200bbb11b6dedb93d222ef771da01eae,metabolism/pk,CYP2B6,cyclophosphamide,rs4803419
+330e14ccdde438e4079d8b79c00ebf59789dcdbe,efficacy,CD40,etanercept,rs4810485
+f8735234d2a1d10aeb40f0645d4f2e9d6574be9a,"dosage, efficacy",COMT,morphine,rs4818
+a90b56ddb1be59449e355f19d361da2efda39d27,efficacy,GABRA3,lamotrigine,rs4828696
+0ca4bd9e5f936388ddd7a22d14e4e5df7fed3f75,efficacy,GABRA3,oxcarbazepine,rs4828696
+58f67c323d9ab5c31cbea702e55a1bf6ae665a6f,efficacy,CHAT,galantamine,rs4838391
+0e3cc2a0b9c264d9ca08fd32f0ded83bc32dee19,efficacy,CHAT,galantamine,rs4838392
+ad7b7b3db12510ebc253ccbd7ec98944ac0abc67,other,MIR595,methotrexate,rs4909237
+edc090b131a3679639edf95fc2dd19ed6d65dd80,metabolism/pk,ARID5B,methotrexate,rs4948496
+1979414eaf99ca094677015525fd2ec824417f8b,efficacy,EPAS1,cyclophosphamide,rs4953344
+26c63aad4f044aaf97aa9757fe2feda02ffc660d,metabolism/pk,OPRM1,cotinine,rs495491
+3f56a5af938745839f486815dcd60c42913c2410,efficacy,ADD1,hydrochlorothiazide,rs4961
+afa964e7942314702d0df5ae857d251ac4e5816f,efficacy,NRXN1,duloxetine,rs4971678
+b0c57597fb45308cff23fa772d1470c8700a857f,"dosage, efficacy",ESR1,morphine,rs4986936
+87f47fee46a7434d3f49c1c73b0d41dc9c029853,metabolism/pk,OPRM1,cotinine,rs499796
+1cf0679cd784b02cba8bd96187f32ee89b66b0f7,efficacy,GALNT14,cisplatin,rs5009910
+f91eeea47c28fcb86c6ff4b4d62831fca94c46bb,efficacy,WDR7,capecitabine,rs501415
+72e1c785be3e1b64b5da2e2eaff66882a7c60ff5,efficacy,CYP2D6,rosuvastatin,rs5030655
+c214789fe7963b96392086356110dc88f385382b,efficacy,CHRNA5,varenicline,rs503464
+58b8d9b081503213a292bf1aaed9d70d7a36913a,efficacy,ERCC2,platinum compounds,rs50872
+b0f1758d08f183bd5ca575d8d92607760f45cabc,metabolism/pk,OPRM1,cotinine,rs510769
+02f982516bc4a76275c6db0a96e40e2f6ab724c6,efficacy,CDA,capecitabine,rs532545
+86e19a61e29020a1c0ffb154b1c73d26c53decf5,"dosage, efficacy",OPRM1,morphine,rs540825
+7eec182552a9484f753ed018ca6d8b2f3cd17049,efficacy,PRDM1,etanercept,rs548234
+f41c1873491662dc176b0e531d278dac41692aa7,metabolism/pk,OPRM1,cotinine,rs553202
+b6be663e161d5891b232b7db55c4d0ad5a2a1b4d,efficacy,CHRNA5,varenicline,rs55781567
+1c69f660517f882276ade898946b5520480e82f7,efficacy,CHRNA5,varenicline,rs55853698
+5eb4034496c8e1e28c095cb544266b553dc742c6,efficacy,LATS2,cetuximab,rs558614
+c1a90b7346cf87641e48f3adb862089a127d94c7,dosage,DPYD,capecitabine,rs55886062
+0b54687f9580bb3dc7cbf7728feb1d3742f9d40b,metabolism/pk,SLC22A1,morphine,rs55918055
+c5ee4a1dd0c8d6eaf8270ed3824916f44286d292,metabolism/pk,CYP2C19,mephenytoin,rs55948420
+e6b636870dcbaa211c9b4ffed86c5278e3637340,dosage,DPYD,capecitabine,rs56038477
+9c0aeff9663de809f4f4b88e09f9b9117fb0ab24,efficacy,DPYD,capecitabine,rs56160474
+12f43fa269faf494cc03498684c2b30663b6c68a,other,MIR5189,methotrexate,rs56292801
+08a9b1f7af4fcd731328d6af48bd7efead23d581,efficacy,MIEF2,duloxetine,rs56355515
+461e095278399130742717d341c5c58f15af00d1,metabolism/pk,OPRM1,cotinine,rs563649
+a36e4302c48f1e31c7d150150ca8d4837fd7ec4e,"dosage, efficacy",OPRM1,morphine,rs563649
+e06b4910bcb8877da4a022bf215868fa7d13a038,dosage,OPRM1,sufentanil,rs563649
+2b303d3ec246484bda93bf674c4b78e1072abb4c,metabolism/pk,SLC10A1,rosuvastatin,rs56903885
+87b3255ae42e57388b3ed9b786effe3c51dbc8bf,metabolism/pk,PSMA4,cotinine,rs57064725
+d39fe2eb84fa981a344a5d5a6371fe2bc4db5145,"dosage, efficacy",COMT,morphine,rs5746849
+a425a72764a4830e96704118c1798ff57cdc4bc9,efficacy,ADORA2A,methotrexate,rs5751876
+e6e0347bd982626695b4f812d945ddb087340509,metabolism/pk,WBP2NL,endoxifen,rs5758550
+f4ed3efb69e0088d4cb77dd7698f0a00b8aff2dd,metabolism/pk,TCF20,dextromethorphan,rs5758651
+3c8a4f6689e41f7c2a0ebb1700628c2dcddb0694,metabolism/pk,CHRNA3,cotinine,rs578776
+3c8a4f6689e41f7c2a0ebb1700628c2dcddb0694,metabolism/pk,CHRNA5,cotinine,rs578776
+3ba1bbf636395f532abc74878b3f282d864357f6,efficacy,CHRNA3,varenicline,rs578776
+a92469703959d258490e6d93f8cc6fb2edd28d4b,efficacy,CETP,rosuvastatin,rs5882
+790a168eb3aece8fe87ed6caa8207a2ff084dd4c,efficacy,HOTTIP,platinum compounds,rs5883064
+024c33764c328844010c1a28fba3939f20e10957,metabolism/pk,CHRNA5,cotinine,rs588765
+ea8914fe50e90b2cf5720b0479acd9ba7634d594,efficacy,CHRNA5,varenicline,rs588765
+8fccef72d39c1a3f910a1bc129673f099a856ee8,efficacy,SCARB1,ranibizumab,rs5888
+c32dbea808143f9853d547b2eea20966534f7db2,metabolism/pk,OPRM1,cotinine,rs589046
+e30b28e63b3196c4991cc01a627c5ce2bfb2fa67,efficacy,ITGB3,aspirin,rs5918
+4591cbb2c2fd2247852237c07b528f1700717b50,efficacy,ADA,methotrexate,rs6017375
+193a4891c7e431b4af7884e1592e75b7021cbc41,efficacy,GP1BA,aspirin,rs6065
+f3e8774cfd5e82b1274bad4e4c809d214a594286,efficacy,TNFAIP3,etanercept,rs610604
+1e89455c728ed19987f25a786f21bcfa370a835c,metabolism/pk,CYP2C19,mephenytoin,rs61311738
+956b6aec27374d65e873c53daf6a39c222f1fe07,efficacy,ALDH1A1,cyclophosphamide,rs6151031
+a73f367d6c3db3591061e22055420b330e1ac2e6,metabolism/pk,IP6K2,dextromethorphan,rs61740999
+f70e21c48beae1b4e6cf025428c26bd93c673f87,efficacy,BEST3,hydrochlorothiazide,rs61747221
+060b1e9c98c67f7a04d8d6fd96271d51376a3824,metabolism/pk,UGT2B10,cotinine,rs61750900
+eceeac9af96f660290747868ee1d2ed68d933822,efficacy,KRAS,capecitabine,rs61764370
+ac6d81cf68b73fa57c9161ad810ba95b1fcb1a5d,efficacy,KRAS,cetuximab,rs61764370
+a0932bb95141b50e9d1d0ac1d2a826a58e3b804f,efficacy,ANO2,duloxetine,rs61908402
+32e4a3ae6043808f4bb69cbd7aa48987e97aa7e4,efficacy,ANO2,duloxetine,rs61908403
+b3db47ef6810ad8c60c2ae09a24317af38d6f6c5,efficacy,ANO2,duloxetine,rs61908404
+001a2d0c256c34bd311b88e9148975e1b8fb9fa8,efficacy,ANO2,duloxetine,rs61908405
+c9b8a96848681deee3dbfbdaf8961ac79e5adcef,efficacy,ANO2,duloxetine,rs61908406
+9884323ed888cb17a401c6443bf28d29487e09d6,efficacy,ANO2,duloxetine,rs61908407
+2361205dd86ef4088fbd80ac6c3f03219d9daa3c,efficacy,ANO2,duloxetine,rs61908408
+26fc72a10b8e1f2a8abcd444e613035435444043,efficacy,ANO2,duloxetine,rs61908409
+2e5b3ec6c23917479d5f17224a0934c2c99c9c93,efficacy,ANO2,duloxetine,rs61908410
+3dd6b5ef75c33c1ed912b88f32a8691352c96950,efficacy,ANO2,duloxetine,rs61908411
+406606e513302a4feb17710dd5936ff7951936be,efficacy,MALAT1,platinum compounds,rs619586
+0511d18ae31d6ffb51eeefbfae718f08190ce7f3,efficacy,AKT2,carboplatin,rs62107593
+2f22e720606cb094416003ee92012cb5913db867,efficacy,AKT2,cisplatin,rs62107593
+b1a671a8f002141214b1473e4653ac024ee44a0e,metabolism/pk,UGT2B7,morphine,rs62296959
+9920925393f24b1d4cf156ec0725b96e0ff31981,metabolism/pk,UGT2B7,lamotrigine,rs62298861
+5a0fe99f60ad5008c0d93a3feb8f5ac8b1e9a0d5,metabolism/pk,UGT2B7,morphine,rs62298861
+07e5554d12e85c7c76b033f88eaf6c7782d2f560,efficacy,BDNF,duloxetine,rs6265
+57bf27853d5d176c04477b3daa21cdde2b0e6cf0,"dosage, efficacy",COMT,morphine,rs6269
+6fbf1d9c5f4ae778cbeab7b1e7c02a15e33f0be4,metabolism/pk,SLC22A1,lamotrigine,rs628031
+00ba36da20b5ea61dcec372f7962506f5b931dd9,efficacy,HTR2A,morphine,rs6313
+36a64fd2a53b081a4d0366caa447a023dba25760,efficacy,CFB,ranibizumab,rs641153
+71feb7d03f25627f4160580464907781689c0a3e,efficacy,CD84,etanercept,rs6427528
+747b6ee682297937c1d00155641a9595dcb60c17,efficacy,AREG,cetuximab,rs6447003
+f32d1ffbd33483155171dffec79c9242fdf0a4f3,efficacy,CHRNB3,varenicline,rs6474413
+eb48ff6848acd6da5a2018c969f5b2ae2ec4ee97,efficacy,TEX10,duloxetine,rs6479008
+e6240af7149b99c95cca0f0027849b0a463e0f2a,efficacy,CHRNA7,galantamine,rs6494223
+22100cc8db22771f608f8e9cae385e455c1e2f81,efficacy,ERCC4,platinum compounds,rs6498486
+b318d753196c513f7ab86000a2a8fc7dd93ecf91,efficacy,PTPRM,methotrexate,rs6506569
+4d6ed603e11796cce1a0a5f8581fde03b3395e27,efficacy,KCNJ6,morphine,rs6517442
+f1f06f361ea6daaebfe923093991ef622c4455d4,efficacy,EGF,cetuximab,rs6533485
+ded3c192d265d3dc9523e4fe5b4c12c393132f45,efficacy,SLC5A7,galantamine,rs6542746
+6545a9124a51d053b717501fb57e363e50157d42,other,APOA5,rosuvastatin,rs662799
+2ef55cb42b810d5cce8b2db1dcba7f1400986fb0,efficacy,FLT1,cisplatin,rs664393
+c6a2c8845173bdaf455f813fa946ee2741b504e7,efficacy,BAD,ranibizumab,rs671976
+ba39129add13aa0956a02ad3ff1fc6cbad68ff8e,efficacy,SLC5A7,galantamine,rs6720783
+6ad263610e03b4c76adac9301a1f9518ef7c411b,efficacy,PRKCE,galantamine,rs6720975
+b109ddc23ca368bd93019933a8416f4d8cdc849e,efficacy,EPAS1,ranibizumab,rs6726454
+f5273624ba15f24ffde88d5a4e84cfbc07fe67e2,dosage,DPYD,capecitabine,rs67376798
+dbbaaa7f2d09dd5f3c3244e635b5996dbd587069,efficacy,GALNT14,cisplatin,rs6752303
+be7a9f54af6b3be9d1c3634abc63f6a8db7b7576,metabolism/pk,UGT1A4,lamotrigine,rs6755571
+0f544ef330740430b168efaba9f87afbfc39c6fa,efficacy,UGT1A6,oxcarbazepine,rs6759892
+75811fbbe0f25bb83df2b87ad01dc09b2f070a8f,efficacy,CHRNA5,varenicline,rs67624739
+70e220b68e645f41a5cca999c11246826db48ea2,"dosage, efficacy",OPRM1,morphine,rs677830
+ce0765f84017ddf5b78148bf0df3f87ca592590f,metabolism/pk,NR1I2,methotrexate,rs6785049
+9b0c6700966f6ca63e28bb81b3a0e29c5dcdc770,metabolism/pk,NR1I2,sirolimus,rs6785049
+3654cbab41180175856c8b377beaba90cefdfb00,efficacy,IL2,etanercept,rs6822844
+6530db3dd1105619fcf74df4db9e063201be5c5a,efficacy,HMGB2,platinum compounds,rs6832850
+2a4ead9aa2885e5f28249963d44af6b1df04cc04,efficacy,EGF,cetuximab,rs6850557
+cdae8082b1571e40054b7b903f0c0e744c5cbe37,metabolism/pk,ABCG2,methotrexate,rs6857600
+99426551067c461c96c88f15d848bd2b1190a407,efficacy,FLT4,cisplatin,rs6877011
+b4470a9e285b6c72d5cd25a34ce24138190598c0,efficacy,GABRA1,lamotrigine,rs6883877
+2df826e5c135d0e4ba9c1443e59dfd6d9bc94a61,efficacy,GABRA1,oxcarbazepine,rs6883877
+a321a373f81c3b1cbe8ba9b5730701c5ed2fbbb1,efficacy,GABRA1,lamotrigine,rs6892782
+c241129707a0d1912de89195c09f6cb9fc42f085,efficacy,GABRA1,oxcarbazepine,rs6892782
+fa3db1b3eed3ee917c52325441306759038a44b3,efficacy,SLC22A16,cyclophosphamide,rs6907567
+fd116b9c754802a2d510afa07dc55209e76a3195,metabolism/pk,OPRM1,cotinine,rs6912029
+356f9e1afe608db11c9c3250d597cec70b25c75d,efficacy,SH3BP2,etanercept,rs6920220
+cbcdc5dc67c6be547c13ea49617a263d4a14b7cf,efficacy,ACHE,galantamine,rs6942609
+02876302576e13f28b3694931a3df511023210ec,metabolism/pk,ABCB1,methotrexate,rs6961419
+eb467ccaa93635cd5ce22b9259aadd61f619c69d,metabolism/pk,ABCB1,methotrexate,rs6961665
+d66957625332a0141e79bc1339e29393f9d74e42,efficacy,NFKBIA,etanercept,rs696
+8fab63a5dc86ca97a8f9d088657827aed6279734,dosage,NFKBIA,sufentanil,rs696
+9bd1282345c05cb752f140fbf6217cbf87791596,efficacy,TYMS,methotrexate,rs699517
+76688e9770684bf9883d8a06853c172038fb11cb,efficacy,VEGFA,ranibizumab,rs699946
+cd5b08dea8f52d7f5cc0200ce4f9c040cb3619e5,efficacy,VEGFA,capecitabine,rs699947
+2cc5467116011489528a3b75ea1509a4f91d4702,efficacy,VEGFA,cyclophosphamide,rs699947
+57249588f7ae4d42dce70c3a1ad8296bfac1b488,efficacy,VEGFA,leucovorin,rs699947
+7912d375e65211dd11d655c077b45b08f5256873,efficacy,VEGFA,ranibizumab,rs699947
+a9563d717aa61c2d81f6863e6d6516d401f7fc90,efficacy,OPRK1,morphine,rs702764
+ff7822661a589572d97ef1f81ecdf615723a9b9b,efficacy,TEX10,duloxetine,rs7035619
+9bcefda03371bbde5800c6403750b550437ea0f9,efficacy,CHAT,galantamine,rs7076926
+3e8625c67d9f0ba86cd948f293645d5845c3a933,efficacy,CETP,rosuvastatin,rs708272
+f9783bd98c9fc6277a2ae7077b9131c3ef5ab1a6,efficacy,CHAT,galantamine,rs7094248
+34ba3be559efee03202bc9da32ca03ddf2313a4b,efficacy,CHAT,galantamine,rs7094421
+531d1cb77805912846e4f0ba5cd46aa0df38f7ec,efficacy,DHFR,methotrexate,rs70991108
+1814084ae833f05bd5d6ec9ba3dcb2c8592712a7,efficacy,GNAS,cisplatin,rs7121
+3875c3bb14088b52f57b8a2253a29bff2858991e,efficacy,EGFR,cetuximab,rs712829
+1065fc36fdf5b485465978ac79713729a286d721,efficacy,APOE,rosuvastatin,rs71352238
+b36e2d825b6bd0ffb61cefb0438d96ab54444144,efficacy,HYKK,varenicline,rs7164594
+6017455efbcf231167a12e94b4e0d24eeaa2e30a,metabolism/pk,CHRNA3,cotinine,rs7170068
+6f5ce5dfafa6c9082c0ec16a4944fbb47b09763f,efficacy,ABCC2,cisplatin,rs717620
+0c008a93603542c267c5487ce83e16458ca9f914,metabolism/pk,ABCC2,methotrexate,rs717620
+27f653205f17e23d38ff2856fb5738480177e66c,efficacy,RAD51,platinum compounds,rs7180135
+973edaec3ba3ff95d0f9a6ebb1ba30b44a5267a5,metabolism/pk,GGH,methotrexate,rs719235
+8d4ceb87066dd18cfa4d0d3b31cd2b1b27636c30,efficacy,RRM1,cisplatin,rs720106
+d67f8138e57a7e44a18db321fb92cbc97025c1ff,dosage,SLC6A4,morphine,rs7224199
+3030d7d2b4f2f3868a2798d6cc4d6820f51cef8f,efficacy,PTPN2,etanercept,rs7234029
+57fba5d360bc4891b5b2b3701f0d6f5b38e83f27,efficacy,SLC22A16,cyclophosphamide,rs723685
+18ebad7d8fe38de1976da9755838566e296cf9e1,metabolism/pk,CYP2B6,cyclophosphamide,rs7254579
+ba30673eeeeb27142b215ee25a76ba5b080ea6f5,efficacy,RRM1,cisplatin,rs725518
+acb61c122262955ab69fc915896a74406d2ba6fb,metabolism/pk,SLC22A1,morphine,rs72552763
+a93d131a3b18ca534fabfa94c72b9385526357a1,dosage,ITPA,methotrexate,rs7270101
+426d99a6b49ed48c528c2529effc818d93088a08,"dosage, efficacy",COMT,morphine,rs7287550
+426d99a6b49ed48c528c2529effc818d93088a08,"dosage, efficacy",TXNRD2,morphine,rs7287550
+7fbdd13e691dd7b6d4a2a3ad1d55aa26ea0cefe0,efficacy,KLRC1,etanercept,rs7301582
+e71445011ecbf178ad024890b3593d31e031804c,efficacy,KLRC1,methotrexate,rs7301582
+ead24a7ff12c5a1518f2fa785d85b94227a78f4c,metabolism/pk,ABCC4,methotrexate,rs7317112
+ecd2905238d5020a918bfea093d1b11195054157,efficacy,ERCC1,cisplatin,rs735482
+005d2ee722d96303018f5e7bc0ad27c6cb389629,toxicity,ADA,methotrexate,rs73598374
+3cb29be1f671dd71a99d5993b974dc117b766000,"dosage, efficacy",COMT,morphine,rs737866
+140d45dc89363c4b2037162f6cf6d906bdcdd284,"dosage, efficacy",UGT2B7,morphine,rs73823859
+389b45b71cba937757ba9889f932ac0de9f34760,efficacy,CSMD1,hydrochlorothiazide,rs7387065
+9167e9034713a99a1522e5ddb64bf41083a03554,efficacy,DHFR,methotrexate,rs7387
+d1228211000d52c688d690b3427c433278a8b1a8,efficacy,NEIL1,platinum compounds,rs7402844
+fd64941c2085b21fc6ab07652fabe07bd4588556,"dosage, efficacy",COMT,morphine,rs740603
+90c127330124ba39ab82ab9d39e3bac38d770e88,efficacy,AKT1,carboplatin,rs74090038
+db41e316acee85073fac8b4408823490965ade52,efficacy,AKT1,cisplatin,rs74090038
+d4687304edfca6b5cd6bfa1ece14fa4d0d1f7f86,efficacy,APOE,rosuvastatin,rs7412
+355795a8f7759c2ea6e62571ab7433871a714ada,metabolism/pk,UGT2B7,morphine,rs7438135
+5bb28b3e62f8b87e8f0f861fb1cd613f4c02b033,metabolism/pk,UGT2B7,lamotrigine,rs7439366
+0f674dac62fe04aec155c5ba56cbfdd9321776b4,metabolism/pk,UGT2B7,morphine,rs7439366
+03dc3559de3d8bcbc0877786cae339c47f660e05,efficacy,UGT2B7,oxcarbazepine,rs7439366
+16f322e9ecfd2e6710d267bf0a757c4d61d6567f,efficacy,CFTR,ivacaftor,rs74503330
+1a3f605c8cd15cc9c492a293363a3737517c69bb,efficacy,TEX10,duloxetine,rs7472
+81a60acd12d838404b37619cd629fa2c0ca81e33,efficacy,DOP1B,cyclophosphamide,rs74743371
+4f3ff95bc958d930b1032766be85208492af77f3,metabolism/pk,CYP2D6,dextromethorphan,rs74966855
+710ed7e8ef274b523d4cf3102fc243aefcd81e6a,efficacy,SLC19A1,methotrexate,rs7499
+6fc3a27e608fe59fa025b66d197d70974418047e,dosage,DPYD,capecitabine,rs75017182
+cd96bfb36d33937daba68ad7a31ca79160f5fe35,efficacy,SLC26A9,ivacaftor,rs7512462
+beb6725cfae3d9684721c65ff0413cc65ef1d1de,efficacy,ERCC5,platinum compounds,rs751402
+0f31830612c34c2f31e5ed8fad3372c6b6c4eaeb,efficacy,CFTR,ivacaftor,rs75527207
+52198ad4760f5c4dded060a38780e2f0667ffba9,efficacy,HSD3B1,hydrochlorothiazide,rs7553527
+dd5ab90510a09a10c724f141a1710aab4a1e0f9c,efficacy,ATIC,methotrexate,rs7563206
+85d466769952b37f24f4bdf0ffa155c58023f492,efficacy,NUCB2,hydrochlorothiazide,rs757081
+78f32ef81cf483180c679fe489e3afba78768466,efficacy,STAT4,etanercept,rs7574865
+cbee47d43f1c1adbf997f45a2bdfea36cb1c1cec,metabolism/pk,ABCB11,rosuvastatin,rs7579275
+2a71825120426490ac9e596813a6c714be12bc0f,efficacy,EPAS1,ranibizumab,rs7589621
+b37132bfaf43bfa27227caba701baf33f7b59f22,efficacy,NEDD4L,hydrochlorothiazide,rs75982813
+7912ad4eb16fb7497b2fed14c26114cf6737612b,efficacy,GALNT14,cisplatin,rs7608731
+5014f9f29a8a3a3094596d5aca89b21ccb32537e,efficacy,ZNF385D,duloxetine,rs7616119
+52380ff0178816092a5979a75439b987b946535b,efficacy,FASLG,platinum compounds,rs763110
+801f1ec338cc185ecb7671bd9a30194621ea2646,efficacy,IL17F,etanercept,rs763780
+8b5223d21861728dcfd20943ea5d48abe4436bfe,metabolism/pk,NR1I2,methotrexate,rs7643038
+2b14edc413f778e6a9f408f82bccc9f2b86201eb,metabolism/pk,ABCC2,methotrexate,rs765027508
+19146e923992eb3d6c492d8a8e6292700e2f35a3,efficacy,ZNF385D,duloxetine,rs7653345
+7b2c8b7b08f881c1c4e2d185badee59ce154ab14,efficacy,VEGFA,cisplatin,rs7664413
+d885fae4324657d6c20c4d1f1cd95e60e70740c8,efficacy,KDR,cisplatin,rs7667298
+3281eb8e27502dc70d6729f89cbb62d318d81b91,metabolism/pk,UGT2B7,lamotrigine,rs7668258
+49b758b2e1228e8cd6cbec40b9654c2540207981,"dosage, efficacy",UGT2B7,morphine,rs7668258
+fac16795167f5155903cd2a1a70d1ce70d68fb31,metabolism/pk,UGT2B7,morphine,rs7668282
+ded49b9ec018813b5d1a963249528fef2c8ec43c,efficacy,KDR,ranibizumab,rs7671745
+ac767a5c6cb6839e136c8f723803fc3ae8e871fe,efficacy,TNFRSF1A,etanercept,rs767455
+2daa9c16171b3341623d880c6d498600240ff9c0,efficacy,HMGB2,platinum compounds,rs7686909
+7d8698843e6547b5c67e2539175f1a4be8688755,efficacy,EREG,cetuximab,rs7687621
+f24235ff4ab19bae60d29256df94f7532c8c8943,efficacy,ABCA1,rosuvastatin,rs769705621
+50cb2c7ac3c08d2c499bb5949ea8179796e758dd,efficacy,CFTR,ivacaftor,rs77010898
+357bf61832f6f53a53629855fb490d8bfb9f4465,efficacy,FBXL17,hydrochlorothiazide,rs7706429
+34da6b7426b9997abddd9a96ecb78d8c1a8751b9,efficacy,ERBB3,carboplatin,rs773123
+0ef33a294346d983dc2c4d0ad8f3ac494b62141b,metabolism/pk,OPRM1,cotinine,rs7748401
+36426ca3d449331d95ce56f3391de9da98fe6a7c,other,CYP3A5,cyclophosphamide,rs776746
+87ae2ecc70d649e297bc43e76b5f5354ea12d237,metabolism/pk,CYP3A5,gefitinib,rs776746
+ef78d5cf7c6d26eb26ae4c9b1f37b7a64fa07b46,efficacy,CYP3A5,rosuvastatin,rs776746
+1879017931b13c02e1f487db74145d33090b2dc3,metabolism/pk,CYP3A5,sirolimus,rs776746
+01e8dfc3164a536faaaa5020159ff56b3fa04afc,"dosage, efficacy",OPRM1,morphine,rs7776341
+e5bc38ccbc77f93619b1bf9e75e69914598b35f6,efficacy,DIAPH3,hydrochlorothiazide,rs77876672
+a4557b2e80d1207f686d1b3ca1b23bf43dc8ea89,efficacy,CFTR,ivacaftor,rs77932196
+f0893c5277913b27e8a21d6a3c418a30660ad5f0,efficacy,ANO2,duloxetine,rs78482393
+1cf09e4d34847d7eaa6d3b5d21cdb04b84b09536,efficacy,ANO2,duloxetine,rs78615940
+49bee99e59b74537ccafce5bbe042158a9a87510,efficacy,CFTR,ivacaftor,rs78655421
+08869c80fdb4ff561c6fb7d98a442ef39fca1660,metabolism/pk,ABCC2,rosuvastatin,rs7899457
+3cc076c42e9dbea2b3114e11572fe853b3d31859,efficacy,HTR7,duloxetine,rs7905446
+2c097672cfff0e4743e6570c7d47cba5f6368a52,efficacy,CASP7,platinum compounds,rs7921977
+a725f2c2cdd9c2abe817e02128d6f25247d2d29c,efficacy,GALNT18,cisplatin,rs7937567
+7d1b9e9efec3242cbefe7631e55a82344c1a4f44,efficacy,RRM1,cisplatin,rs7940013
+35383d5c7488196e21c18b2b73ef9c5b00229aac,efficacy,NUP107,platinum compounds,rs79419059
+82e0ba28caaac7e06ab69c645f6bf2c8230512d5,"dosage, efficacy",TAOK3,morphine,rs795484
+6aaa05cf2dea59a5e8998752575980a88c1316c5,efficacy,HOTAIR,platinum compounds,rs7958904
+3c1a2a7c3cc48e5dd78b1587de2d6f706b9b9fee,efficacy,VDR,etanercept,rs7975232
+319012a334e3f48c03d6c79e570f798afa9f1ae2,efficacy,FLT1,cisplatin,rs7993418
+2d315192f32f79ba718fbd5f68dbc303844146e7,efficacy,FLT1,cyclophosphamide,rs7995976
+2de1ffc54a4ad2d9df4aa2ed801332cf8779efc4,efficacy,HTR2A,duloxetine,rs7997012
+b7e0e09b584e0554bd22e158cc708aee8e1ef94a,efficacy,HTR2A,morphine,rs7997012
+4ca2152a9468dd38a8aae4924f75ed32dffd15f0,efficacy,ATP7B,platinum compounds,rs7999812
+154bcb658f3111ee8e8aecf3f4ee7d292f979671,efficacy,CFH,ranibizumab,rs800292
+ca871eb5b2797c02be83af7422c707a8c16c79a5,efficacy,CFTR,ivacaftor,rs80034486
+48def6d2ede0b96e6cc8445be4a14bdaae436d23,efficacy,CFTR,ivacaftor,rs80282562
+1e26ce3bcbd7465383125ddc532df3a672bc3189,efficacy,TK1,capecitabine,rs8071253
+0f867eb6c8215768b6e1ee9ac7f6594148192bed,efficacy,CYP2B6,varenicline,rs8109525
+3e4a3a65e7b366997590d9991e03eb7a55a009bd,metabolism/pk,ABCC2,rosuvastatin,rs8187692
+f76fe82d2ed28ca64cacdb096d5f7675058b0c75,metabolism/pk,ABCC2,rosuvastatin,rs8187706
+3589d18902b3d8ce687ebe803cae22b015ecb56c,metabolism/pk,ABCC2,methotrexate,rs8187710
+342b39079d9a4ccf9439c4c2aa4e780963556a16,metabolism/pk,ABCC2,rosuvastatin,rs8187710
+981e354a106608d17ccea9cdf1df0b49cd83ddca,efficacy,CYP2B6,cyclophosphamide,rs8192709
+818ea87d20827f2391ace28d173bda65bb970151,efficacy,VEGFA,capecitabine,rs833061
+f3f3840391e8cf86686027c2cd7299c607795d11,efficacy,VEGFA,cetuximab,rs833061
+cfac6b9b1f602ceaf73c9ee8c888cb591c2efe54,efficacy,VEGFA,cisplatin,rs833061
+60137ade880dd6f2c29a15c25dafb0ec42c26189,efficacy,VEGFA,leucovorin,rs833061
+5d4ccb37ea10aaa5d2adc81ee15b352ba7a5d71a,efficacy,VEGFA,ranibizumab,rs833061
+1124ee171a0b18de2ccae3347e568420846dafdd,efficacy,VEGFA,ranibizumab,rs833069
+3119eebf15fc890fab4565dbc23efa22340f2a9c,dosage,REL,sufentanil,rs842647
+6165a24cb19e073d842a97a31d8fb4e106be25c5,efficacy,XRCC3,cisplatin,rs861539
+f54e1326d427589a49fb54f36e3da416a9f905d9,efficacy,XRCC3,platinum compounds,rs861539
+4bbb6d5bc9a2ce15e51b6752db8aab858ff00bfa,efficacy,MSH3,platinum compounds,rs863221
+be236958a3797dd8cb2f9d595723b08855249176,metabolism/pk,ABCC4,methotrexate,rs868853
+7bbe05260869a7dd9f2285827c4e5d47d7fab03b,efficacy,ERCC5,platinum compounds,rs873601
+5331a01709040717d9fbd1acd8c99ab64f7f1e1a,efficacy,ALPL,etanercept,rs885814
+8265e772fa38cd3f2810777078c7472976469c71,dosage,NFKBIA,sufentanil,rs8904
+f78f59b9197f068d76aeef2b26081b5bc878ee5c,metabolism/pk,ABCB1,methotrexate,rs9282564
+d849c90c0a9838a5c84504f8f9cad9a4326157fe,efficacy,GBP6,etanercept,rs928655
+512e94733c3a45d19cdda6503260f232c6226ad9,efficacy,EGF,cetuximab,rs929446
+077cd42da66a1c559dd732b28c4dedfb207d208b,efficacy,ZNF816,etanercept,rs9304742
+a01d0dda7895e4b5685368546ce507914ae4fd78,efficacy,ZNF385D,duloxetine,rs9310657
+963195c25c9f5d61a031868346b9fd0e7a47c3c6,efficacy,ZNF385D,duloxetine,rs9310658
+c579f360f6d8db00efb856164a42e3d97f8cacdb,efficacy,PLCE1,hydrochlorothiazide,rs932764
+31290fae5dcace49807034ad39b6a080ec8cd1a2,efficacy,CYP2C9,lamotrigine,rs9332120
+286d1c261db1dd3fbe5a4a02be74ebbe103a0875,efficacy,C2,ranibizumab,rs9332739
+7d7dc82484201d2c5fe84d53ec5481a6dc2f6f99,"dosage, efficacy",ESR1,morphine,rs9340799
+3c9f0b9a38a7844daa47a595dd83fd01a2ec9a7f,efficacy,CCND1,cetuximab,rs9344
+a892380cd17acde23b359ad679c20c1b98080819,metabolism/pk,CCND1,methotrexate,rs9344
+cc2dd7d5fa23242f47e605cb085d1f0c8dac3f71,efficacy,CCND1,platinum compounds,rs9344
+e90ba591da35f3a57ae92675b5a1fa62c47e0e73,efficacy,TREML4,duloxetine,rs9369266
+c3350087e31564e84fd8797c5a336557986decb3,efficacy,VEGFA,carboplatin,rs9369421
+4c4738dbda5c522648745a7baa1242f14062b58e,efficacy,HLA-G,capecitabine,rs9380142
+232f6ae275519609e38eeab2361a3dcf8a6b252e,metabolism/pk,ABCC4,methotrexate,rs9516519
+f6f6490b9c7250958c6752fad7f8e406bfb49a8b,efficacy,ATP7B,platinum compounds,rs9535826
+43adb92f3ca871a04c2706f0caa5c7d39fa36fe6,efficacy,ATP7B,platinum compounds,rs9535828
+2c77b23530572b9ba9578a22d05454ddc1ec35f4,other,ABCC4,cyclophosphamide,rs9561778
+6a26effeb0ea6789e2d8e9ece4d2bb267465e5ed,efficacy,UGGT2,hydrochlorothiazide,rs9590353
+179785c015c6782f2717c1d24cb189164d1e2f6e,efficacy,UBE2I,cisplatin,rs9597
+833dc5683cb4042624aeb00da0125c643fbe0b30,efficacy,SYN3,ranibizumab,rs9621532
+24e6378ce022e8b4690e3c2fae2f740287ab1aa2,efficacy,DRD3,duloxetine,rs963468
+8bf59979328afeff296163489c6b48668f1fade2,efficacy,GALNT14,cisplatin,rs9679162
+178ffa59c4fa3d1fac777045957ccbf93c195465,efficacy,EPAS1,ranibizumab,rs9679290
+d6ce4af0f8c571a9da5461eb5972e0eb336d9df7,efficacy,MAP3K1,etanercept,rs96844
+920d3d47c7b33c4b9731d45e63a48500ab137091,efficacy,ZNF385D,duloxetine,rs9819548
+4874f40ad7796c6cfdca58267277b682b95fd231,efficacy,ZNF385D,duloxetine,rs9824595
+c6e3bec704c422392535f728a6e1f1003594c1d1,efficacy,ZNF385D,duloxetine,rs9873889
+1e99ee3b0cf2dc41725555093067109020a61b6c,efficacy,ZNF385D,duloxetine,rs9879065
+14c3e1163dbf4bf330471a4989fd4fc7e2861ca4,efficacy,BIRC5,methotrexate,rs9904341
+a3699d11af5d28317cfecd9ebfbdb426797a5963,efficacy,ANKFN1,hydrochlorothiazide,rs9915451
+580f83be54509c9e33fc1ab6c54461d749f5ae83,efficacy,RRM1,carboplatin,rs9937
+ed6f9e56214373a99e93823b4abbd4e960092899,efficacy,AREG,cetuximab,rs9996584
+7b8f473a9c2d86d18c2c6654697cd13575de1cc1,metabolism/pk,SLC22A1,morphine,SLC22A1 low activity
+d892cba8c883bea445eb5fb61b4b01694b506595,efficacy,SLC6A4,duloxetine,"SLC6A4 HTTLPR long form (L allele), SLC6A4 HTTLPR short form (S allele)"
+37cad3c4d95ae8dcf920958811dfe6de0dba9cfc,metabolism/pk,SLCO1B1,methotrexate,"SLCO1B1*1, SLCO1B1*14, SLCO1B1*37"
+6b641c643c7155ca0f569e2dde38bfc19b5b078a,metabolism/pk,SLCO1B1,methotrexate,"SLCO1B1*1, SLCO1B1*15, SLCO1B1*37"
+18d900926ff9c0254354e89090758d59f8f95e17,metabolism/pk,SLCO1B1,rosuvastatin,"SLCO1B1*1, SLCO1B1*15"
+2dfa5128e38c2613d5b44471e2972a7d8ad9d923,metabolism/pk,SLCO1B1,methotrexate,"SLCO1B1*1, SLCO1B1*20, SLCO1B1*37"
+d41bd6ababfb8d1685edd18e45448c8942349226,metabolism/pk,SLCO1B1,methotrexate,"SLCO1B1*1, SLCO1B1*23, SLCO1B1*37"
+2287b38c22a2dec4545ac216dc95d5b046913f81,metabolism/pk,SLCO1B1,methotrexate,"SLCO1B1*1, SLCO1B1*31, SLCO1B1*37"
+3023e894696a32702866681742714692a37a3555,metabolism/pk,SLCO1B1,methotrexate,"SLCO1B1*1, SLCO1B1*5, SLCO1B1*37"
+c1380880ac205d30caf635f7cb0b58a251026c36,metabolism/pk,SLCO1B1,rosuvastatin,"SLCO1B1*15, SLCO1B1*37"
+fa604b988c2636b1985def009b5c239f2f5a8f0f,metabolism/pk,TPMT,rosuvastatin,TPMT intermediate metabolizer
+f06dacb541cd410555778fba1d2dc821e92a690a,efficacy,TPMT,methotrexate,"TPMT*1, TPMT*2, TPMT*3A, TPMT*3C"
+b5aa2dfe0413eb00143920f3aee2809988181b5c,dosage,TPMT,methotrexate,"TPMT*1, TPMT*3A"
+2a1f8e3ed5af1d14b6e98809471ba96e6916c64b,efficacy,TPMT,cisplatin,TPMT*2
+d7dd53b45f0a3028d38d625e75d6b6787d297da7,efficacy,TPMT,cisplatin,TPMT*3B
+0621230078a5ba05ee477ed535ab36f37c7b6d5b,efficacy,TPMT,cisplatin,TPMT*3C
+8be568d180d09feef67bbf045807ad575fae9259,efficacy,UGT1A1,carvedilol,"UGT1A1*1, UGT1A1*28, UGT1A1*37"
+4bc1d1970037e70fdc5b5a0e1037397ad25c5693,metabolism/pk,UGT1A1,carvedilol,"UGT1A1*1, UGT1A1*28"
+4ece984dce289be7360e3a4afc74fa9b6fce4ed7,efficacy,UGT1A1,cisplatin,"UGT1A1*1, UGT1A1*28"
+6ec2169c74a0886143a858020a6d1d554aeb971d,efficacy,UGT1A1,leucovorin,"UGT1A1*1, UGT1A1*6, UGT1A1*28"
+830161276346c2ac60e6a514d39e093e21c0bf6f,"efficacy, toxicity",UGT1A1,leucovorin,UGT1A1*28
+691be78a854d14f7956e619a0225b5df17eca5c7,metabolism/pk,UGT1A1,morphine,UGT1A1*28
+4091f8c88c3f33491c4705405a02cbbcff2dfa74,metabolism/pk,UGT1A4,lamotrigine,"UGT1A4*1a, UGT1A4*1b"
+d8cd45e7e96458bcaf20fb03ba4a8d2058b51235,other,UGT1A4,lamotrigine,"UGT1A4*1a, UGT1A4*2, UGT1A4*3a"
+a07f13fac78b37581184ecaa132037e69171b7d0,efficacy,UGT1A4,lamotrigine,UGT1A4*3b

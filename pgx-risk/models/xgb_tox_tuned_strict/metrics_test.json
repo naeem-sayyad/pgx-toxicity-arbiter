@@ -1,0 +1,11 @@
+{
+  "test": {
+    "AUROC": 0.9135,
+    "AUPRC": 0.9479,
+    "F1": 0.8217,
+    "Precision": 0.871,
+    "Recall": 0.7777,
+    "Support_pos": 1772,
+    "Support_neg": 1315
+  }
+}
